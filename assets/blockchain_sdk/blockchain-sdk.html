@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; connect-src http: https: ws: wss:; img-src 'none'; style-src 'none'; object-src 'none'; base-uri 'none'; frame-src yy:; form-action 'none'">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Safnect Webview Assets</title>
+  </head>
+  <body></body>
+  <script>
+    window.WebViewJavascriptBridge = {};
+    window.HuaxinBcConfig = {};
+  </script>
+   <script src="./WebViewJavascriptBridge.js"></script>
+   <script>
+    if (!window.WebViewJavascriptBridge.inited) {
+      window.WebViewJavascriptBridge.init(function() {});
+    }
+   </script>
+   <script src="./vendor.min.js"></script>
+   <script src="./main.min.js"></script>
+  <script>
+    console.info('[BlockchainSDK Assets]:', (window.HuaxinBc || {}).info);
+  </script>
+</html>

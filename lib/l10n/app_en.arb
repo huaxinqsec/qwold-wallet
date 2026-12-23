@@ -1,0 +1,96 @@
+{
+  "@@locale": "en",
+  "nfcCommunicationInterrupted": "NFC communication was interrupted. Hold the card firmly against the phone and try again.",
+  "nfcScanSheetTitle": "Ready to Scan",
+  "nfcScanSheetCancel": "Cancel",
+  "recoveryPageScanHint": "Step {current}/5\n{title}\n{description}",
+  "@recoveryPageScanHint": {"placeholders": {"current": {"type": "int"}, "title": {"type": "String"}, "description": {"type": "String"}}},
+  "createPageScanHint": "Step {current}/3\n{title}\n{description}",
+  "@createPageScanHint": {"placeholders": {"current": {"type": "int"}, "title": {"type": "String"}, "description": {"type": "String"}}},
+  "appTitle": "Qwold", "createWallet": "Create wallet", "recoverWallet": "Recover wallet", "language": "Language", "english": "English", "simplifiedChinese": "Simplified Chinese", "traditionalChinese": "Traditional Chinese", "languagePageChooseTitle": "Select language", "languagePageChooseDesc": "You can change this anytime in settings.", "languageOptionEnglish": "English", "languageOptionSimplifiedChinese": "Simplified Chinese", "languageOptionTraditionalChinese": "Traditional Chinese", "languagePagePrivacyTitle": "Secure & Private", "languagePagePrivacyDesc": "Your language preference is stored locally and never shared.", "walletSettings": "Wallet Settings", "settingsPageSubtitle": "Manage your wallet and application settings", "settingsWalletSecurity": "Wallet & Security", "settingsChangeWalletPassword": "Change Card Password", "settingsUnblockCardPin": "Unblock Card", "settingsResetCard": "Reset Wallet Card", "settingsRecoverLostCard": "Recover Lost Card", "settingsSupport": "Support", "settingsFaq": "FAQ", "settingsTermsOfService": "Terms of Service", "settingsVersion": "Version",
+  "startupFailed": "Wallet data could not be loaded.", "retry": "Retry", "privacyAndTerms": "Privacy policy and terms", "acceptAndContinue": "Accept and continue", "wallet": "Wallet", "walletDataReady": "Wallet data is ready.",
+  "setCardPin": "Set card password", "pinSetupDescription": "Enter a 6 to 16 character password. The same password will be written to all three wallet cards.", "cardPin": "Card password", "confirmCardPin": "Confirm card password", "pinMismatch": "The passwords do not match.", "pinFormatError": "Password must contain 6 to 16 characters.", "pinStoredOnCardOnly": "Your password is stored locally on your wallet cards.", "continueLabel": "Continue", "walletSetupComplete": "Wallet cards are ready",
+  "holdCardNearPhone": "Hold the requested card against the phone until the operation finishes.", "scanCard": "Scan card", "waitingForCard": "Waiting for card", "scanWalletCard": "Scan wallet card {cardNumber}", "@scanWalletCard": {"placeholders": {"cardNumber": {"type": "int"}}}, "updateCard": "Update wallet card {cardNumber}", "@updateCard": {"placeholders": {"cardNumber": {"type": "int"}}},
+  "nfcUnavailable": "This phone does not support NFC.", "nfcDisabled": "Turn on NFC and try again.", "nfcCancelled": "Card scanning was cancelled.", "nfcTimeout": "No card was found before the scan timed out.", "duplicateCard": "This card was already used in an earlier step. Please use a different card to continue.", "wrongWalletCard": "This card does not belong to the current wallet. Please use a card from this wallet and try again.", "unsupportedCardVersion": "This card version is not supported.", "abnormalCard": "The card is in an unexpected state.", "pinIncorrect": "The card password is incorrect.", "pinBlocked": "This card is locked. Unlock it before continuing.", "cardWritingPending": "Card writing is not enabled in this build yet. No card data was changed.",
+  "createWithThreeCards": "Create Wallet with 3 Cards", "createSecureWallet": "Create your secure wallet", "createSecureWalletDescription": "Protect your wallet key with shares across 3 NFC cards.", "pinSetupTitle": "Set card password", "pinSetupShortDescription": "Enter a 6-16 character password.", "recoveryPinShortDescription": "Enter the password shared by the cards in this wallet before recovery.",
+  "stepCounter": "Step {current}/{total}", "@stepCounter": {"placeholders": {"current": {"type": "int"}, "total": {"type": "int"}}}, "totalCardScans": "{count} card scans", "@totalCardScans": {"placeholders": {"count": {"type": "int"}}}, "scanStep": "Scan card {cardNumber}", "@scanStep": {"placeholders": {"cardNumber": {"type": "int"}}},
+  "initializeFirstCard": "Initialize Card 1", "initializeFirstCardDescription": "Scan a blank card and keep it against the phone. This card becomes Card 1 and creates the wallet key.", "prepareSecondCard": "Prepare Card 2", "prepareSecondCardDescription": "Scan a different blank card and keep it against the phone. It will become Card 2 for this wallet.", "prepareThirdCard": "Prepare Card 3", "prepareThirdCardDescription": "Scan a third blank card and keep it against the phone. It will become Card 3 and complete the wallet set.",
+  "readRecoveryCard": "Read recovery card {cardNumber}", "@readRecoveryCard": {"placeholders": {"cardNumber": {"type": "int"}}}, "readRecoveryCardDescription": "Scan a different wallet card and keep it against the phone until reading finishes.", "rotateRecoveryCard": "Update wallet card {cardNumber}", "@rotateRecoveryCard": {"placeholders": {"cardNumber": {"type": "int"}}}, "rotateRecoveryCardDescription": "Scan the requested card to write its refreshed recovery material.",
+  "blankCardNote": "Use a blank card for this step. A card that already contains wallet data will be rejected.", "creationOverview": "This setup needs 3 NFC scans. Use three blank cards in order: Card 1 creates the wallet key, then Cards 2 and 3 receive the wallet shares.", "recoveryOverview": "Recovery needs 4 card taps: read the first card, read and update the second card in one tap, then update the other two cards.", "keepCardStill": "Keep the card still until the operation completes",
+  "createStepCounter": "Step {current} of 3", "@createStepCounter": {"placeholders": {"current": {"type": "int"}}},
+  "createScanStep": "Scan step {current}/3", "@createScanStep": {"placeholders": {"current": {"type": "int"}}},
+  "savingWalletTitle": "Saving wallet", "savingWalletDescription": "The three cards are ready. The app is saving the wallet locally.", "creationDoneDescription": "All three cards are set up. Store them separately.", "creationDoneButton": "Done", "loadingLabel": "Loading", "createOperationError": "Operation failed: {message}", "@createOperationError": {"placeholders": {"message": {"type": "String"}}},
+  "createPageTitle": "Create wallet", "createPageSecureTitle": "Create your secure wallet", "createPageSecureDescription": "Protect your wallet key with shares across 3 NFC cards.", "createPagePinTitle": "Set password", "createPagePinDescription": "One password for all three cards.", "createPagePinStorage": "Your password is stored only on your cards", "createPageDoneTitle": "Wallet cards ready", "createPageStep1Title": "Set up card 1", "createPageStep1Description": "Hold the first blank card against your phone until complete.", "createPageStep2Title": "Set up card 2", "createPageStep2Description": "Use a different blank card. Keep it in place until complete.", "createPageStep3Title": "Set up card 3", "createPageStep3Description": "Use the last blank card to complete your wallet.", "createPageBlankNote": "Use a blank card for this step. A card that already contains wallet data will be rejected.", "createPageOverview": "This setup needs 3 NFC scans. Use three blank cards in order: Card 1 creates the wallet key, then Cards 2 and 3 receive the wallet shares."
+  ,"recoveryPageTitle": "Restore Wallet", "recoveryPageStepCounter": "Step {current} of 5", "@recoveryPageStepCounter": {"placeholders": {"current": {"type": "int"}}}, "recoveryPageDoneShort": "Recovery complete", "recoveryPagePinTitle": "Set password", "recoveryPagePinDescription": "Set a new card password. No old password needed.", "recoveryPageEnterPin": "Enter password", "recoveryPageScanCardTitle": "Scan card {cardNumber}", "@recoveryPageScanCardTitle": {"placeholders": {"cardNumber": {"type": "int"}}}, "recoveryPageReadCardDescription": "Hold card {cardNumber} against the back of your phone.", "@recoveryPageReadCardDescription": {"placeholders": {"cardNumber": {"type": "int"}}}, "recoveryPageScanStep": "Scan step {current}/5", "@recoveryPageScanStep": {"placeholders": {"current": {"type": "int"}}}, "recoveryPageCurrentCard": "Current card", "recoveryPageAvailableCard": "Available card", "recoveryPageNewCard": "New card", "recoveryPageUpdateRemainingTitle": "Update card", "recoveryPageUpdateRemainingDescription": "Tap any card that has not been updated.", "recoveryPageUpdateFirstTitle": "Update First Card", "recoveryPageUpdateFirstDescription": "Scan the first card again to write and activate its new share.", "recoveryPageUpdateSecondTitle": "Update Second Card", "recoveryPageUpdateSecondDescription": "Scan the second card again to write and activate its new share.", "recoveryPageUpdateThirdTitle": "Update last card", "recoveryPageUpdateThirdDescription": "Tap the last card that has not been updated.", "recoveryPageImportReplacementTitle": "Add new card", "recoveryPageImportReplacementDescription": "Tap a blank replacement card to finish recovery.", "recoveryPageSecondTouchNote": "Keep the card in place until the update finishes.", "recoveryPageDone": "Your wallet is ready to use.", "recoveryPageOverview": "Recovery takes 4 card taps. The second card is read and updated in one tap, followed by updates to the other two cards.", "recoveryPageReplaceOverview": "This recovery uses two cards for authorization without their password, updates those two cards, then writes one blank replacement card. The replacement card password is configured separately.", "recoveryPageClose": "Close", "recoveryPageSkipThirdCard": "Skip, finish recovery", "recoveryPageSkipThirdCardTitle": "Skip updating the third card?", "recoveryPageSkipThirdCardWarning": "The app can finish recovery with two cards. The third card will keep its old version and cannot be added to this wallet later. If it is found, treat it as invalid and replace or reset it.", "recoveryPageSkipThirdCardConfirm": "Skip and finish",
+  "recoveryPageBlankRecoveryCard": "This is a blank card. To recover the wallet, scan one of the existing wallet cards at this step.", "recoveryPageBlankReplacementRequired": "Please scan a new blank card.",
+  "cardPinSheetTitle": "Enter card password", "cardPinSheetDescription": "Verify your password to continue this secure wallet action", "cardPinSheetLocalVerification": "Password is verified locally on the card", "cardPinSheetAttemptWarning": "The card is temporarily locked after 5 incorrect attempts", "cardPinSheetConfirm": "Confirm and continue",
+  "selectLanguage": "Language", "welcomeBrandName": "Qwold", "welcomeBrandEnglish": "Qwold", "welcomeTitle": "Your assets. Truly yours.", "welcomeDescription": "Three-card shares · Local encryption · No exposed private key", "welcomeSecurityNote": "Keys are generated inside the cards", "welcomeCreateTitle": "Create New Wallet", "welcomeRecoverTitle": "Restore existing wallet", "welcomeRecoverDescription": "Use two wallet cards to restore app data", "welcomeReplaceTitle": "Reset wallet card", "welcomeReplaceDescription": "Clear an interrupted card and restore it to blank",
+  "cardPinErrorIncorrectWithRemaining": "Incorrect card password. {retries} attempt(s) remaining.", "@cardPinErrorIncorrectWithRemaining": {"placeholders": {"retries": {"type": "int"}}},
+  "cardPinErrorBlocked": "This card is frozen. Unfreeze it before trying again.",
+  "cardNotPending": "This card has already been updated. Scan a wallet card that has not been updated yet.",
+  "recoveryWrongCardStepThree": "This card was already scanned in Step 1. For Step 3, scan either of the other two wallet cards.",
+  "recoveryWrongCardStepFour": "This card was updated in Step 3. For Step 4, scan either of the other two wallet cards that have not been updated.",
+  "recoveryWrongCardFinalStep": "This card has already been updated. For the final step, scan the only wallet card that has not been updated yet.",
+  "recoveryWrongCardTip": "Wrong card for this step. Follow the instructions and try another card.",
+  "recoveryPageSuccess": "Recovery successful",
+  "recoveryProtocol": "SECURE RECOVERY",
+  "recoveryPhaseRead": "Read card",
+  "recoveryPhasePassword": "New password",
+  "recoveryPhaseRestore": "Restore",
+  "recoveryPhaseUpdate": "Update cards",
+  "recoveryPhaseFinish": "Final card",
+  "recoveryReadyToScan": "Ready to scan",
+  "recoveryKeepCardStill": "Keep the card in place",
+  "recoveryPasswordAction": "Save new password",
+  "recoveryFirstCardDescription": "Hold any original wallet card against the back of your phone.",
+  "recoverySecondCardDescription": "Tap another card from this wallet to authorize recovery.",
+  "recoverySecurityCaption": "Two cards authorize recovery. Your old password is not required.",
+  "recoveryCardUpdatedCaption": "Keep the card in place until the update finishes.",
+  "recoveryCompleteTitle": "Wallet restored",
+  "recoveryNextStep": "Next: {step}",
+  "recoveryPasswordMismatch": "The passwords do not match.",
+  "recoveryRetry": "Scan again",
+  "recoveryLocalPasswordNote": "This new password will be written to the cards as they are updated.",
+  "recoveryActionFailed": "Unable to complete this step. Please try again.",
+  "@recoveryNextStep": {
+    "placeholders": {
+      "step": {
+        "type": "String"
+      }
+    }
+  },
+"recoveryBackgroundFailed": "Cards restored successfully, but background wallet setup failed. Retry to finish saving wallet data; no card scan is needed.", "recoveryBackgroundRetry": "Retry setup",
+"creationBackgroundFailed": "Cards created successfully, but background wallet setup failed. Retry to finish saving wallet data; no card scan is needed.",
+  "creationPasswordNote": "This password protects all three cards. Keep it safe.",
+  "creationPasswordAction": "Save password & scan",
+  "creationPasswordFailed": "Could not set the password. Please try again.",
+  "creationEyebrow": "SECURE SETUP",
+  "creationPhasePassword": "Password",
+  "creationPhaseCard": "Card {number}",
+  "@creationPhaseCard": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "creationCardReady": "Ready",
+  "creationCardCurrent": "Next",
+  "creationCardWaiting": "Blank card",
+  "creationPrepareCards": "Have three blank cards ready before you begin.",
+  "creationScanAction": "Scan card {number}",
+  "@creationScanAction": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "creationNextCard": "Set the completed card aside. Pick up the next blank card.",
+  "creationFinishAction": "Open wallet",
+  "creationExitTitle": "Leave setup?",
+  "creationExitDescription": "Your wallet is not fully set up. Keep all three cards and finish setup before using it.",
+  "creationStay": "Continue setup",
+  "creationLeave": "Leave setup"
+
+}

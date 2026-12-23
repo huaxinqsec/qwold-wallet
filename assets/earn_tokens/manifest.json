@@ -1,0 +1,1739 @@
+{
+  "sources": {
+    "1inch.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/1inch.svg",
+      "sourceSha256": "20414d41c3758c4c035bc63fc44c2b1fa837e8eaed6a42217cb3a35af1504f26",
+      "assetSha256": "aa549fbcce3e563e23d84131023f57a0d85b02f81b279833dd5e35ef65fe69d5"
+    },
+    "aave.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/aave.svg",
+      "sourceSha256": "5b1b8adc120ffdfbd91e9c774299c615910fdea1c90015fc649755f4c5267546",
+      "assetSha256": "dbdb67a2c73932f8fbbe3bc1faa36f296ad5079717a77646066cbafd5d60f0a9"
+    },
+    "bal.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/bal.svg",
+      "sourceSha256": "29e4b9a70d290df8f2b16048ff5418f08d1ecf57d38758d0873c5e08a4939af0",
+      "assetSha256": "edeb1771360fb4fa416958d79d8c7866c905946f41212dee6acbe083eb91e405"
+    },
+    "btc.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/btc.svg",
+      "sourceSha256": "e9ea7c99dba7d74978bba799d7590b496c79377c0aeb77d91e5d1fb73ff6594f",
+      "assetSha256": "e5b33dc109075a2cf7fbff632a1ace6a44fa0b8cd210f3ce2485927a0e4aa7c8"
+    },
+    "crv.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/crv.svg",
+      "sourceSha256": "a420966c59b95b7a516cb5bd03013808684e3a07753b0a363f4cce0c8c47d5ec",
+      "assetSha256": "c564d88a1a195a2620de217564d130ff960ce7d1b63fe856c12bf2d3d663c500"
+    },
+    "dai.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/dai.svg",
+      "sourceSha256": "91ad32e1db7073978ec74140a6c00c684815200a691b1afe44567cee3685bf0c",
+      "assetSha256": "be3b2fae3a35ef48df816812865cd777067ff81542c7ed8caa940e04279d4b2c"
+    },
+    "ens.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/ens.svg",
+      "sourceSha256": "611b9578e0601f6e590e58f207e865d0f58c3efd947e846172697edb3e6af173",
+      "assetSha256": "d52f3b47182af6106656c76bb6b2b7cee576123d8bcec345535674f6847178fa"
+    },
+    "ethx.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/ethx.svg",
+      "sourceSha256": "64ec8b57a99e494d1550705a986b98985a22c6e4f9b802d4aee6b93a8d2d5088",
+      "assetSha256": "3474234dbf8d2eb7958acddddd4425f1333d144c41eb623b2847ed777e63d9b3"
+    },
+    "eurc.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/eurc.svg",
+      "sourceSha256": "f748e0bd227d54e32b1ee83af6352981ef64544a7ddf9f361924cd86f9e43ecf",
+      "assetSha256": "c9bcf8ce2ad4eba5f9ad51bb788735bdb63d3722d584098a0f820b096a64b735"
+    },
+    "fbtc.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/fbtc.svg",
+      "sourceSha256": "4a67468ea126e04fd6f8e39c0827377cbb2c0bc44803b833dc33600d5a4af94d",
+      "assetSha256": "5cfbda4e5915dcc16da8032836064efeabc0064f82970fa61adf30587c402005"
+    },
+    "frax.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/frax.svg",
+      "sourceSha256": "73a18837b56ffca2fb270938b7f47ac9887b45aa727e9d6a16f505470950aa71",
+      "assetSha256": "20045a045f2eb6392317ee5f1a46634ac44b9d4871469a671459635547f92248"
+    },
+    "fxs.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/fxs.svg",
+      "sourceSha256": "d35a1537f35a5ea3661c98717ffb4a28cd93378106bcc8c5424b4110031273ab",
+      "assetSha256": "f4e47e14b946893b21657c3ce941d831b108801b6d7e31f35d4f71309439c853"
+    },
+    "gho.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/gho.svg",
+      "sourceSha256": "4f5c435d1092cfa5cc74968cea43b3a109b6d733c664fedcc292c0e804304fec",
+      "assetSha256": "63b6aaf7479cfb151d9e91d5691ba07f3261feb2e6c131b8d47c8f319c0c561c"
+    },
+    "knc.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/knc.svg",
+      "sourceSha256": "26d603391679656c9eb76a8967b21aae105d0bc6252687d5c95aa204481a1f33",
+      "assetSha256": "ad5ae0beb6a9ecbfbc89174d3d49896579d53429b355df615f9c211d62fecd2b"
+    },
+    "lbtc.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/lbtc.svg",
+      "sourceSha256": "891e9887e7f68227e34b809fefc4c896d4157177fd2a50303db8c9b0fedd5b67",
+      "assetSha256": "edff42b6f40e930c32757ccaeed9a6e1cf22ea528a0f85473fe42d4671fc6354"
+    },
+    "ldo.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/ldo.svg",
+      "sourceSha256": "5af908444abfe052ca06224c1b4292b5f2311708ec7919b16968077362e3731f",
+      "assetSha256": "30ad25a36770c64cb0bd4fb2741491feb308822b46e8128ac128a6569b0f93d3"
+    },
+    "link.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/link.svg",
+      "sourceSha256": "408cb6cf3c7ab80fe7b343a76ec9415fc0d55d2ddb4fbd22e8c2f653652faad2",
+      "assetSha256": "ae308fd1c48a6bb6e901bcbd2815a7f02af02054b333df3d17ec1344e06b0713"
+    },
+    "lusd.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/lusd.svg",
+      "sourceSha256": "795d6873a5c43a17e9ab15a19abd9064a28ddcd026e20bb081ff9320240d7967",
+      "assetSha256": "6a0ccd62b1e2e3d2ad36ae07155d479cbf4bd9c0770e44c17b7b02a5ea70d36e"
+    },
+    "mkr.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/mkr.svg",
+      "sourceSha256": "ffe7fb0ffdd5cad896e43cf5ede6e57e37cef382cefa5847e7f0bbe5c2ab3473",
+      "assetSha256": "a40f17030f291859e14a1d83dae34f9311524812bfe59c3677a74f1b24a4777b"
+    },
+    "aave-ptusdg.png": {
+      "url": "https://raw.githubusercontent.com/aave/interface/10ee93718548922a87324d9861cb90dcda70415b/public/icons/tokens/ptusdg.svg",
+      "sourceSha256": "7fc1eca0c94ca380b8ce4d80cb8ddcbbd16252c3955f1f4b58de2b96e1b33024",
+      "assetSha256": "a903a854ee91d721ff5da4108309b59d04cce9c766479573ad2ef0ec003a6c72"
+    },
+    "pteusde.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/pteusde.svg",
+      "sourceSha256": "d819c9e6e4f65570fdb8524263c6f35b6d53868055f8662befc3f765ec50729d",
+      "assetSha256": "768f6c53c44e2738e414d9687515f76c7049dcd3d69202d590ed55ba0c2b7a0d"
+    },
+    "ptsusde.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/ptsusde.svg",
+      "sourceSha256": "8c56c9850ec7163107a4bc986e2bba06eceee22952651d779b15969fb832a062",
+      "assetSha256": "36c0cda2043952ef9a989585a45e54943098daf5bab4efcf008fdc4ce2284e02"
+    },
+    "ptsrusde.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/ptsrusde.svg",
+      "sourceSha256": "0b52bda8652b12abc4ee08805da083cf4b709e952fb2522aa1ca855e3e61c1ce",
+      "assetSha256": "fcc065620529c8d22387c9b9c0487085793719dfacb8e22501d3b119a3b1d686"
+    },
+    "pyusd.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/pyusd.svg",
+      "sourceSha256": "1529111317480f36627db0195577ae117e1e186c8a8f56ce823c602e4e23eeca",
+      "assetSha256": "3147dfe3ec070c7f5a6c6b99d1380521cfa4bc1df4032886800cf7376536c9de"
+    },
+    "rlusd.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/rlusd.svg",
+      "sourceSha256": "37a873dfc2569bea10a0d793f4932370f51319a36161f152523e7b59b39dc69f",
+      "assetSha256": "b471fd7ca66aa796363505c73b25bd6c0f43cc7bc51c956e2de9afd2ab707ba2"
+    },
+    "rpl.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/rpl.svg",
+      "sourceSha256": "e051c95ebb176763ec56d9010146337b260b028d0bcda2f85b3d3195f00d9ab4",
+      "assetSha256": "d4c048a2642652ceac6c4b7253fcdf8ba8f5b09e4983c316ad44aee37eb20d97"
+    },
+    "snx.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/snx.svg",
+      "sourceSha256": "edce5749a293cdcfa108769a512c823bb25b3edda77144138937847228497f98",
+      "assetSha256": "6a94effb3321ede9b4f9f1a2fc039ce80ab45299d83330367111321c1a920c7d"
+    },
+    "stg.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/stg.svg",
+      "sourceSha256": "4eeeb82fa2fdb559b9d5652e15c1b68c2a4bcd62fd2e99c1aff1584e46eceba2",
+      "assetSha256": "9bea6bee1b4b4031bd6a5a594362d2502d128a6124d0cee3d66196303f9bfd30"
+    },
+    "uni.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/uni.svg",
+      "sourceSha256": "a759241f778d34f294a454697a9fccdae158d36de5dc83876ab713f3545de901",
+      "assetSha256": "b8cdf0f8b078d937046465dfb8a2fb7bd969df092893a88a9732ea9d6b33cb69"
+    },
+    "usdg.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/usdg.svg",
+      "sourceSha256": "8eda1522dcd742af7108dc0748d3860ccc04d0c955c5e532688c119181623f4b",
+      "assetSha256": "00ae0cf8e11f0e2c35d52a65f1c8a83a2dd6b2be88e09b4fe41eb6816cb35718"
+    },
+    "usds.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/usds.svg",
+      "sourceSha256": "8f7545e74d04d2aa3a25bf2ade6b80a6e960d767fdf283e2eda5c34280fa592b",
+      "assetSha256": "935c101eb9d45ad810d672d8b363f95f0df49eec8c66557d821608587abe7a25"
+    },
+    "usdt.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/usdt.svg",
+      "sourceSha256": "cbc193c35371ea70ff5241e8d9c571441e64ee88531ee4366a9ae94cb16c2990",
+      "assetSha256": "47bb14471bf0f6ef9374d30521d5d5b6bf2abeaf0a81c814b422997e051f0403"
+    },
+    "usde.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/usde.svg",
+      "sourceSha256": "1171f7df5d6b6c139a1ee60dcc576428d0abf1049ab965dbb066bfb53d936350",
+      "assetSha256": "afde8bba30b9df2382010ce2dec58c58ae040598150baf5d26964ee1d2dfa7c3"
+    },
+    "usdtb.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/usdtb.svg",
+      "sourceSha256": "3047375fab94b6fc5466277719e9769c18ef9c791bfb98f24aba465e18f11132",
+      "assetSha256": "19636e56094c9f79a5b0da5cd26816d246d2c1c5aeac3ded78276d0ab03a69f5"
+    },
+    "wbtc.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/wbtc.svg",
+      "sourceSha256": "54bfdd97b72719969a99239a14d7250376177c43c02656a8bf02750d44944614",
+      "assetSha256": "afe3a48bbc46afbd54d1335d7e6a223dd506d47a23316bb833e4db1c28387a91"
+    },
+    "weth.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/weth.svg",
+      "sourceSha256": "c0b567bd541bf50332072c13c19211ffd025062127c75818df52a588414a9655",
+      "assetSha256": "bcaa17475af74463b0c10cbf5c65cdaf60ad3bff9bc3b54ce0f272f848a23f24"
+    },
+    "xaut.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/xaut.svg",
+      "sourceSha256": "d5cb5778ef5eba4ec19598116df95a0125d29e845a6632b3323d4d9f0e1ca398",
+      "assetSha256": "1f1b8b8cc21640c8e113eb38fd6b9d913bb0307900f6d4d183bb3e69875baac0"
+    },
+    "cbbtc.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/cbbtc.svg",
+      "sourceSha256": "42cd15fe2b9391da51d557eca463bc0a807fd7875113efacdcf9564f63722765",
+      "assetSha256": "737073fe0067ed9ea6a673130d9e5241b61a9b85d1163f7e1eb1cb3c50c8d2f2"
+    },
+    "cbeth.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/cbeth.svg",
+      "sourceSha256": "d05a5e47f488b96b454198462e053f83cdb5207002429cac855df72bebfdb5ad",
+      "assetSha256": "a429089f097dd0be66c29ab4256059079fd4c8fef650e8d34c4f90c2c4e154c3"
+    },
+    "crvusd.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/crvusd.svg",
+      "sourceSha256": "7c2d39c56b6f565b737b4b33bf6bf671e157a1136d740bcf16672d38d0ba88e1",
+      "assetSha256": "876a9d215049b6541691652df36a3a06d5bdaaa85b766758e80197fb1c9e7fc9"
+    },
+    "ebtc.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/ebtc.svg",
+      "sourceSha256": "b3735f5e6aa5d018ec26e1c61064d97111059ef643369589fee6b8b4c5f959bb",
+      "assetSha256": "c06c8569a66621d9c6da29bd46025289a729c40f5de9de8483a118ba54d6675a"
+    },
+    "eusde.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/eusde.svg",
+      "sourceSha256": "5fe3f84a03131180aa9c3981b2569452973b6810e7d47aca5bb235f0c14d4f61",
+      "assetSha256": "762da510823348a0d1ba2100e62f3b39d7b2ff98d5d8eadceed5b93041cb3fe8"
+    },
+    "ezeth.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/ezeth.svg",
+      "sourceSha256": "2a49abcd5df4f45a34f32227969c4f74d471c2dea51412d2084b4953a8068140",
+      "assetSha256": "54e1057543ed0f8a8eb868aaebd93a20025fdc42c86bc43be2e83cf13a95c234"
+    },
+    "musd.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/musd.svg",
+      "sourceSha256": "9d2e3cd7888db7176e28a3f3ba0e125511a1df291565b63eca0ccc538167b1f0",
+      "assetSha256": "d31907390ece3d0cab54ee39fb51eee6cc6abf89929ed04b57297023503fb189"
+    },
+    "oseth.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/oseth.svg",
+      "sourceSha256": "40609130d19b7bef4824fa1626c21c612ca57a4e3a477c0d86b3e595f29dd579",
+      "assetSha256": "9a054a86e86a515add9bc05b295d543aa519723186e68e2e2539235a07edb519"
+    },
+    "reth.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/reth.svg",
+      "sourceSha256": "b640f9143237c96635703815ca6c1f1e767c112ffedbcc56884ede02f3991b24",
+      "assetSha256": "b911f0fec5616de3ec932d3024a6ead3ffff06b3eb7995c95fd06af5446e3511"
+    },
+    "rseth.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/rseth.svg",
+      "sourceSha256": "f4ee1643e839fb57fda86063b6e26508a766d977f550a6b08146222c3cd9daff",
+      "assetSha256": "453483c4432f8fb501cb60daed011fca1b0eba7f06756f8592d577495605ae28"
+    },
+    "gnosissdai.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/gnosissdai.svg",
+      "sourceSha256": "93124371c41b9970a1dd0d7ce47b9c25ff4fb6935e29f6cb7889cc02b54e9b4e",
+      "assetSha256": "76614ac6f775adc990a225a1e3bc2ae2c812d3956a362bfdf6ebf11be7550fa4"
+    },
+    "susde.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/susde.svg",
+      "sourceSha256": "0d2e0f6e6e9be5af4f1baaed73d0912badf8f8d60d7f3b43e733d76599fdefa9",
+      "assetSha256": "01b6fc8d5893a36df94726746667cfa00353499a44f5ff18920f0493d8b0b294"
+    },
+    "syrupusdt.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/syrupusdt.svg",
+      "sourceSha256": "833f3403c8141c495cc834b3549811e5fdb8e18238ed96a762af95995c301380",
+      "assetSha256": "512eb5d4bc625870427b730546fda9f8c2a3cd86f56474b1ea3f3a77e4cd8fdf"
+    },
+    "tbtc.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/tbtc.svg",
+      "sourceSha256": "ec189f6774e528f5a60cc74bc1be80249e432c784d3c7232754be2ea4aa58037",
+      "assetSha256": "ba13820241163ad6cf8b32777c2630cd27aeb9c04e602c546446d033e3a2487a"
+    },
+    "teth.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/teth.svg",
+      "sourceSha256": "ef25caf9ef8705eab72fc2d297759b0b4a554fb195eabd408d066e01d7630f86",
+      "assetSha256": "edb91c93a95f125f3ec5c4f82d62af4b50554c6717869cfc1b82841990a983a7"
+    },
+    "weeth.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/weeth.svg",
+      "sourceSha256": "fe888a0aba0005d9f4ca04c9a3b5c3bc629e8a7f392c9dab3fc13222be6273b1",
+      "assetSha256": "bb5100f0654f7fb8dee0cfd866f9405d3bb526d10f80ea9916a73e32cf3b12ce"
+    },
+    "wsteth.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/wsteth.svg",
+      "sourceSha256": "a44eb9b6b4d97a7a967171679356c12d620494da8eeb65293d1149ea55f12419",
+      "assetSha256": "0e09d8ba8d256b1aabadc505169bf3e827b32dff8fb83c865a3b6cf5585e0cdd"
+    },
+    "aave-acred.png": {
+      "url": "https://raw.githubusercontent.com/aave/interface/10ee93718548922a87324d9861cb90dcda70415b/public/icons/tokens/acred.svg",
+      "sourceSha256": "3dfd13836f1e3ba2da64a212258159d355150d460e852f566c83f540a494117e",
+      "assetSha256": "652a04367cf2f07a813af27bb3ad277cfd0b0d78501e1d12f0e074d1463f0afe"
+    },
+    "aave-jaaa.png": {
+      "url": "https://raw.githubusercontent.com/aave/interface/10ee93718548922a87324d9861cb90dcda70415b/public/icons/tokens/jaaa.svg",
+      "sourceSha256": "64009679927310783e4c4fef4a1f30834ffbe4e31f5abcc6691c7e1899d4f47e",
+      "assetSha256": "e6321a5a95e651fce9d927618271157b3dfd2ec713c0df9972639e46bcba64eb"
+    },
+    "aave-jtrsy.png": {
+      "url": "https://raw.githubusercontent.com/aave/interface/10ee93718548922a87324d9861cb90dcda70415b/public/icons/tokens/jtrsy.svg",
+      "sourceSha256": "af1e5986d16fe10881eb3d38b12ed534660f751b0364e1dfcc36a12188576214",
+      "assetSha256": "20b4d0e38f3603ceecc60a1df7e7a3b3a37ac58429661fd6f507d7b6c46a0b50"
+    },
+    "aave-uscc.png": {
+      "url": "https://raw.githubusercontent.com/aave/interface/10ee93718548922a87324d9861cb90dcda70415b/public/icons/tokens/uscc.svg",
+      "sourceSha256": "500decc3b98384568762a1dc5e531b6e64ae32cbbc6c899395420cd609d4897d",
+      "assetSha256": "feec3f6982cb7372ed5efd859cefdd29ef5caeb168f14ce32a26df1abf5e6ffd"
+    },
+    "aave-ustb.png": {
+      "url": "https://raw.githubusercontent.com/aave/interface/10ee93718548922a87324d9861cb90dcda70415b/public/icons/tokens/ustb.svg",
+      "sourceSha256": "dd797219bbcfc1e9b3a8c2ffb334fb1ecaad781bcd8c5d816b3f0fadb272dd4c",
+      "assetSha256": "9e8dea967e78b1393d32bebfcd791e2dba16ad4f5d87b91576075b9b3fc83f93"
+    },
+    "aave-usyc.png": {
+      "url": "https://raw.githubusercontent.com/aave/interface/10ee93718548922a87324d9861cb90dcda70415b/public/icons/tokens/usyc.svg",
+      "sourceSha256": "660b5caafe0a564bf0a8851f328dc8ecff8fdff865eaaab1e9ab44e02e8b0b5f",
+      "assetSha256": "e469e83c3a969666e18e29f7f761803ace0e5d12d3e9881c7217060012ffe29d"
+    },
+    "aave-vbill.png": {
+      "url": "https://raw.githubusercontent.com/aave/interface/10ee93718548922a87324d9861cb90dcda70415b/public/icons/tokens/vbill.svg",
+      "sourceSha256": "41a677a8a977a6ebd7a604622ed5b47db07917ca3b3b583efa97648044084e6c",
+      "assetSha256": "d0736eb89dedfd421b365c82cfb90bbd03e25f4528561077f78015f3f6bc93c6"
+    },
+    "aave-mglobal.png": {
+      "url": "https://raw.githubusercontent.com/aave/interface/10ee93718548922a87324d9861cb90dcda70415b/public/icons/tokens/mglobal.svg",
+      "sourceSha256": "1d16e0fe64360280bc1b1ea1949642dde8e9f67e7e0dcffa8dbd08603fd9d84e",
+      "assetSha256": "49a0d6e302ac90fdacc33ac62500587b3731dea98f9676fd308cd47f4e08c8de"
+    },
+    "arb.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/arb.svg",
+      "sourceSha256": "f4916dbd8714b92b928ce8729593a61a1d242ed8dbd180ca6aaeb8bb8189c1f5",
+      "assetSha256": "8c10fd77b017dfbcead6107cab62ba827dc502b446bd7d90e802dd63a424c214"
+    },
+    "eurs.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/eurs.svg",
+      "sourceSha256": "cd89cfb51c848e51daf7603b7ad5de99ecb468984b81698ba86d60870fa86e03",
+      "assetSha256": "4a24610bbfd84c24ca44bb19e6ace3d6e5bc4b2127b99a93c64352a199abe518"
+    },
+    "mai.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/mai.svg",
+      "sourceSha256": "64da2c68a8a50c1c9f05d9a98c6c1fa8c9b8a72b9ea318467ba8fa33412787df",
+      "assetSha256": "71c49371fd8175e530f15fdd32615fdf7478046949c1509503c9d7d6103dbc06"
+    },
+    "usdt0.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/usdt0.svg",
+      "sourceSha256": "1d29a434146b992fdd66538a7e4d0cc0332f281b5cf07530a659c2abed6143c9",
+      "assetSha256": "741619da13938c222189112aea440059cd62e000893ba2da9ce38d9db8458cac"
+    },
+    "ausd.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/ausd.svg",
+      "sourceSha256": "7336b5bc7028359734d562f5111c1c92ddff03f3d89c9dd6f2c95864bcc430e8",
+      "assetSha256": "8cdfd203d74b58975eb1bdd3d53b392bd350d27c1083e41d5879f5eb47af7693"
+    },
+    "wavax.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/wavax.svg",
+      "sourceSha256": "9f25dbf573e0f74706912b6d61e2eebf50a0a34ffc1961412753df559db7a004",
+      "assetSha256": "7db5582a39f07baed257707b8bd74df57a383caca9595aeff15fd64f83ef2598"
+    },
+    "savax.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/savax.svg",
+      "sourceSha256": "cf6ba62672e8ba997cdecb50ca02a18c21436b5cfacb88949dc598d9a39e41e4",
+      "assetSha256": "7b83f21e267fc1a0e2c42c12da29aa7308a9e4af693f990e6fc7b4d6ff7fa16f"
+    },
+    "wrseth.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/wrseth.svg",
+      "sourceSha256": "fa2b1f48ae75086dc5c13672c217ff4130ff300186537e68a52ef87f4c9c67b5",
+      "assetSha256": "6dd9eb9923a17de5832970a5d1c38ad95e2b3f27b0cb4ffa6b377b4d7b8c9605"
+    },
+    "usdbc.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/usdbc.svg",
+      "sourceSha256": "af463dcf281eeb3220db72c4177a2c4189f2bda7e5b854d2c41ea9e01353d0bf",
+      "assetSha256": "5d72d075c9bc7e8659c29ee5d06c323c6f04aa936666174d4494e9e26a8fe6b5"
+    },
+    "syrupusdc.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/syrupusdc.svg",
+      "sourceSha256": "a37aa448981f9c9529c0e04a97d6be46199f0bee0865ae5b2cbb4048f90d3535",
+      "assetSha256": "820652c4f757659d28d38f0303d5dc95db5c12f83246f696538b987211552c79"
+    },
+    "cake.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/cake.svg",
+      "sourceSha256": "1c2089167f79caaa3622362f5035c2145e10ec4a38df97745d17df249d4bc4c9",
+      "assetSha256": "c63ed60e518509aaf38abe70c07b4d9f359cb917665d09e1498fbca8ba9fa5d5"
+    },
+    "eth.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/eth.svg",
+      "sourceSha256": "4acd86bb46b4884ccbd815138c1b9c312ef3ed0354d6c25a7b3031aa70cf2930",
+      "assetSha256": "c75eb710435a406a2b532537e21aac5580d249b8834e12cbf189930ad2f7bbaf"
+    },
+    "fdusd.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/fdusd.svg",
+      "sourceSha256": "937d603bd15f64a2d0201df3e6fbd42551960dd756a1daab640b83b217dd8b7f",
+      "assetSha256": "47529193f10ba3ce1996c7513fc8ce0a895c218d7bc498af4621521324b6fc53"
+    },
+    "aave-wbnb.png": {
+      "url": "https://raw.githubusercontent.com/aave/interface/10ee93718548922a87324d9861cb90dcda70415b/public/icons/tokens/wbnb.svg",
+      "sourceSha256": "c6830e5470bd54e6c5c23d51496224b2ba0e7e7a24168f87aaf78fe87160a49c",
+      "assetSha256": "7b12f3ad42e9a60c1c153b9d93e72c49cb290f0fb7397ce12a39b1814c6fe394"
+    },
+    "aave-celo.png": {
+      "url": "https://raw.githubusercontent.com/aave/interface/10ee93718548922a87324d9861cb90dcda70415b/public/icons/tokens/celo.svg",
+      "sourceSha256": "23231d355fbeb57284d111ff938e2835e3d65ca1a6ed572382ebd9caf09e3f18",
+      "assetSha256": "75b9f919dbc83d8bb9889703484a0e3660b1e76571be6e688ee38e7ad7fb2925"
+    },
+    "eurm.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/eurm.svg",
+      "sourceSha256": "b28f70077415afa50cf61bebf09647c2449a23c8c9c891ffea71dc448b4cc96c",
+      "assetSha256": "c7fca10cc582e328f3aa59b02efbbbf8c59de45be6d3ec0cd8abd8b968d9ee35"
+    },
+    "usdm.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/usdm.svg",
+      "sourceSha256": "cafdfffd49a808221c064eb457e8ff92fbbc58b6feb5e276ab7fdd7b95454927",
+      "assetSha256": "8976045f972f366d2a5a4ecf7807e781c5f5507dfd7522258fe87d607913abdb"
+    },
+    "eure.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/eure.svg",
+      "sourceSha256": "82e5a3c8b7ac84dbe4172f7a13b8c9adcbd3efdc6e8fce4172bb2ed061d1be61",
+      "assetSha256": "b66320d8e790508789d2a893fbdc1d7496454fc197a4b0231ef10194f2e19dc1"
+    },
+    "gno.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/gno.svg",
+      "sourceSha256": "1740d577e26d7300a6a41b2811fa85acad1f3e7a10d8ce02204ee137a3799a8f",
+      "assetSha256": "f1cb084c0dc790b69b1a6035481ce97f62efe2ad6fa775c4f880deac1df86083"
+    },
+    "wxdai.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/wxdai.svg",
+      "sourceSha256": "e07cd9ab7cbb2c7930bd1bdd0afd21f8505d3edde3a9bf9ede00cd6c115674c5",
+      "assetSha256": "295bc3f8c5eb50fcfc2b8eb4e6a048be1557de6723e1da2db170de4269dee892"
+    },
+    "metis.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/metis.svg",
+      "sourceSha256": "3338adc759fda850e2fffb52215160fdf7812946a4e124da36b5ef72b17a359b",
+      "assetSha256": "6a5a03529bbad83a411c0acbe5bb19a992e7b45d0152b84bf87bf1aa5865d589"
+    },
+    "op.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/op.svg",
+      "sourceSha256": "c0500cc54f8acc885f428ac0e048d4974b0fd4a0eee264befec2b3d959554022",
+      "assetSha256": "f5397e43067c16a88d60b4bdd67c28cf5e5db36d7198d13eeb44c034535b08eb"
+    },
+    "susd.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/susd.svg",
+      "sourceSha256": "c9eba8b90363ca5dc04c87a198379df57c9d42df427079201576a414b30dc817",
+      "assetSha256": "cd85cc3c03bf492607acd1a5abc746b3a3c6f3020b0fd316f6405ac28fa467ee"
+    },
+    "dpi.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/dpi.svg",
+      "sourceSha256": "a3dd5537ec7c478ffafd60e7ea9b8882fa2ad75c0adac7e54654ef576bf99dce",
+      "assetSha256": "0cab59056cc68219f07c792139fbd1e2a526b4413b4ed2bc1eb3481d8b4b7015"
+    },
+    "eura.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/eura.svg",
+      "sourceSha256": "addd90d4d48ffa73d65efccea0fcb89e52f7a7a4c689b0c2a2ff21d79650a765",
+      "assetSha256": "fc9cd92681f433914050fb48b1ac018932e469f5cfb5dee9f730f05f10bb1982"
+    },
+    "ghst.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/ghst.svg",
+      "sourceSha256": "d0d86a3bcd99dba9a4e79d3308b190f445d156f08074ce16ff6626f571917cc1",
+      "assetSha256": "81e883d08180a8da5ddcf55a9283860c3db359b6e203e32e4a07125fdda02b4a"
+    },
+    "maticx.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/maticx.svg",
+      "sourceSha256": "190810ef1bc01b54e805324b359ab183b791e4ed594abda374a648ba0bb49ab1",
+      "assetSha256": "9677b3d603b5d60c9722a0bf4dc5d9bff9ca88478176a96fd926c4564ff74a34"
+    },
+    "sushi.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/sushi.svg",
+      "sourceSha256": "1719ce80d15c07300be1d9cb3cd5fc5fdcd988e31c2338b0f8d4ffef37a3a3dd",
+      "assetSha256": "e2f48bba1c9b15b3584ebb07a72576b4ca81cbffd8636f9f1dc6e094a759758f"
+    },
+    "wmatic.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/wmatic.svg",
+      "sourceSha256": "30e2fe33e7f2b3dd3f05b7ae9dee8a676d625ad30a7704eeef9affdbbecd8f0b",
+      "assetSha256": "23549ddaa106bccb9510590dce2a9182e9f4b73c65286defbd864dcb1036230c"
+    },
+    "jeur.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/jeur.svg",
+      "sourceSha256": "0aa64a8983bbdeeeedb4cb5d8be84d3d6ae316c47e8e5eadcf01646e66ec740d",
+      "assetSha256": "60efd4225cc7564b6a1a275c950f85571e08ad77b4422191a42425dcb9110c71"
+    },
+    "stmatic.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/stmatic.svg",
+      "sourceSha256": "7c70dd526f411b4af540c5ad17ff50ac1b959f08d7ad6775c74a4536b1c980ad",
+      "assetSha256": "2b31892f9aa3b71ea46450859caff3ec25166d4e9bcbd07a6afd247a9e4fcfbd"
+    },
+    "scr.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/scr.svg",
+      "sourceSha256": "00f26bb8cecd609479d74b92ce8536f4d410136adf61815c33dd6905fd2ab514",
+      "assetSha256": "7a254fb3d088d79ac0363c3ca8138509d26d3e996ca4134ef2316541b9429d24"
+    },
+    "sts.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/sts.svg",
+      "sourceSha256": "0ea3d26ce81fb09c3b2068b1cfc637429e0cf9d1c4fdce9e5ce2f00083ba4ce4",
+      "assetSha256": "a4dcb9dd68b745b0fdcc6ef39c9823d97471a7e3b06591cc13038b19a3742644"
+    },
+    "ws.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/ws.svg",
+      "sourceSha256": "900b7e74bf8a1aa5ff4fe5df02f3fdb557300cc03d1bfc8138cfa90f492507ba",
+      "assetSha256": "0ce102858a402dce6f8702fa6ba53f62e48015aa6fcc09d835bde0299df86ee0"
+    },
+    "zk.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/zk.svg",
+      "sourceSha256": "ce1201bc03c21c164443e1679edf4d97fad5f492ccb36574c612e07fd0e641a3",
+      "assetSha256": "337e751605c9bd0f5f3a52de71fa092abdb158738b9db8b95d5e17511273b7d2"
+    },
+    "aave-ptusde.png": {
+      "url": "https://raw.githubusercontent.com/aave/interface/10ee93718548922a87324d9861cb90dcda70415b/public/icons/tokens/ptusde.svg",
+      "sourceSha256": "ac4768c52913f38efc66ec6cfaf9dc4a88ddddca1dd0105e72f76c07ec8ad56d",
+      "assetSha256": "1c0d5ed1225f775411e7f543c20cc68e897acb890029166517b05b39d3544307"
+    },
+    "xpl.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/xpl.svg",
+      "sourceSha256": "c7617a3781f2029e0017801bef631e62f2862ed8174b6fdbbe9881295a1c25a5",
+      "assetSha256": "ed28ac2c55ef54946c5c4d48928918d1952399c83142677ec549b838ebcaf535"
+    },
+    "xaut0.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/xaut0.svg",
+      "sourceSha256": "d54d5f069303ea21d31a7721c57cb13630e0689ab413e26910b93bd1e2fc31b1",
+      "assetSha256": "57cbd7ccbe6c01b6c93c78de4cba74de12c3e24ce560950395ed605c8821a2c2"
+    },
+    "solvbtc.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/solvbtc.svg",
+      "sourceSha256": "da44e06bd2f334daae8f8739036da4fd8865e5fd761b658845326fd7e77392d1",
+      "assetSha256": "984cf3617adfd755d60783658fd8030253e8b407de1c93758ad0ae6de72c30d1"
+    },
+    "kbtc.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/kbtc.svg",
+      "sourceSha256": "c700ea3611fd00f92c8948b9d7244b9a5e5666919c9e3dbb89439db022c651c5",
+      "assetSha256": "446a7787227fddf122add0dd969fa7fb260fe91b5e66460b15b1067673718076"
+    },
+    "wmnt.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/wmnt.svg",
+      "sourceSha256": "46fddab83431c6aa1249cbb526b5b91b9036d7f002bc35031e0fbd6c311a02be",
+      "assetSha256": "a0495fd86a974cbeaa39b34a4fd6cd6e81050e5f8ee8406658c85ad0492e37c9"
+    },
+    "aave-stcusd.png": {
+      "url": "https://raw.githubusercontent.com/aave/interface/10ee93718548922a87324d9861cb90dcda70415b/public/icons/tokens/stcusd.svg",
+      "sourceSha256": "d2a29e65bf2b885f722122da89b187540851bf5cef07d9afd12b5ee22c3fc147",
+      "assetSha256": "bf3a1c2bfa89b8b80f4f6b112b6fa2539f756f8076d8c85a44966631f5d665cb"
+    },
+    "wokb.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/wokb.svg",
+      "sourceSha256": "16f06d7c74ab7fe0c3189ff093a533f1b819f9949ab0ae9988d314179fd174a4",
+      "assetSha256": "c3c6f2af28bc4ca2a46c6d5de7653a7cc255e25bfcaf81f2d50d151d46cfe6de"
+    },
+    "xbeth.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/xbeth.svg",
+      "sourceSha256": "dab67ced758446624879107229c8f9c8480d4d39857dd10be870f73d9112f0d9",
+      "assetSha256": "d6b6bbc41ad5bbfdc3ab7f756c2af8b32042776661ba14a11ee0f63e53028acf"
+    },
+    "xbtc.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/xbtc.svg",
+      "sourceSha256": "9c9548dd8e518572d6fa6f48c549fd84e25db978e44cd762cfe4be51b05b1fb0",
+      "assetSha256": "a63ff4447ace25b25a68d004d7b7aa0b0e95f450c900679c5661049132557dff"
+    },
+    "xeth.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/xeth.svg",
+      "sourceSha256": "5cac1a3b9c5a1b8d6f988060d3b8f8e0c82778138a69bdb0422fea417f318677",
+      "assetSha256": "b15851d1a3245a8c9fea87275fd265044b0c6b6db77c1e13b5ee7d4147ea5fe2"
+    },
+    "xoksol.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/xoksol.svg",
+      "sourceSha256": "67ec23df2287f0f5ad815214257c87de87eae87afae213cbda5b3ae7f6ff2118",
+      "assetSha256": "f7e3637be952b877aaa88bcccfd6e972660924fe3b524da1d28c5e64e6583cbe"
+    },
+    "xsol.png": {
+      "url": "https://raw.githubusercontent.com/aave-dao/web3-icons/bf3f678dcc662cedea16135f6fcdf6c48bd60a6d/icons/full/xsol.svg",
+      "sourceSha256": "bac53a4d7e827c11a8dd9483a70fa314c459247a653abc6758250aa591e1e750",
+      "assetSha256": "36d0aa46904ec6b6ba0599585444761cdbf9494f4a336a0384fd08ba6f885bc8"
+    }
+  },
+  "tokens": {
+    "1:0x111111111117dc0aa78b770fa6a738034120c302": {
+      "symbol": "1INCH",
+      "asset": "assets/earn_tokens/1inch.png"
+    },
+    "1:0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9": {
+      "symbol": "AAVE",
+      "asset": "assets/earn_tokens/aave.png"
+    },
+    "1:0xba100000625a3754423978a60c9317c58a424e3d": {
+      "symbol": "BAL",
+      "asset": "assets/earn_tokens/bal.png"
+    },
+    "1:0xb0f70c0bd6fd87dbeb7c10dc692a2a6106817072": {
+      "symbol": "BTC.b",
+      "asset": "assets/earn_tokens/btc.png"
+    },
+    "1:0xd533a949740bb3306d119cc777fa900ba034cd52": {
+      "symbol": "CRV",
+      "asset": "assets/earn_tokens/crv.png"
+    },
+    "1:0x6b175474e89094c44da98b954eedeac495271d0f": {
+      "symbol": "DAI",
+      "asset": "assets/earn_tokens/dai.png"
+    },
+    "1:0xc18360217d8f7ab5e7c516566761ea12ce7f9d72": {
+      "symbol": "ENS",
+      "asset": "assets/earn_tokens/ens.png"
+    },
+    "1:0xa35b1b31ce002fbf2058d22f30f95d405200a15b": {
+      "symbol": "ETHx",
+      "asset": "assets/earn_tokens/ethx.png"
+    },
+    "1:0x1abaea1f7c830bd89acc67ec4af516284b1bc33c": {
+      "symbol": "EURC",
+      "asset": "assets/earn_tokens/eurc.png"
+    },
+    "1:0xc96de26018a54d51c097160568752c4e3bd6c364": {
+      "symbol": "FBTC",
+      "asset": "assets/earn_tokens/fbtc.png"
+    },
+    "1:0x853d955acef822db058eb8505911ed77f175b99e": {
+      "symbol": "FRAX",
+      "asset": "assets/earn_tokens/frax.png"
+    },
+    "1:0x3432b6a60d23ca0dfca7761b7ab56459d9c964d0": {
+      "symbol": "FXS",
+      "asset": "assets/earn_tokens/fxs.png"
+    },
+    "1:0x40d16fc0246ad3160ccc09b8d0d3a2cd28ae6c2f": {
+      "symbol": "GHO",
+      "asset": "assets/earn_tokens/gho.png"
+    },
+    "1:0xdefa4e8a7bcba345f687a2f1456f5edd9ce97202": {
+      "symbol": "KNC",
+      "asset": "assets/earn_tokens/knc.png"
+    },
+    "1:0x8236a87084f8b84306f72007f36f2618a5634494": {
+      "symbol": "LBTC",
+      "asset": "assets/earn_tokens/lbtc.png"
+    },
+    "1:0x5a98fcbea516cf06857215779fd812ca3bef1b32": {
+      "symbol": "LDO",
+      "asset": "assets/earn_tokens/ldo.png"
+    },
+    "1:0x514910771af9ca656af840dff83e8264ecf986ca": {
+      "symbol": "LINK",
+      "asset": "assets/earn_tokens/link.png"
+    },
+    "1:0x5f98805a4e8be255a32880fdec7f6728c6568ba0": {
+      "symbol": "LUSD",
+      "asset": "assets/earn_tokens/lusd.png"
+    },
+    "1:0x9f8f72aa9304c8b593d555f12ef6589cc3a579a2": {
+      "symbol": "MKR",
+      "asset": "assets/earn_tokens/mkr.png"
+    },
+    "1:0x9db38d74a0d29380899ad354121dfb521adb0548": {
+      "symbol": "PT-USDG-28MAY2026",
+      "asset": "assets/earn_tokens/aave-ptusdg.png"
+    },
+    "1:0xbc6736d346a5ebc0debc997397912cd9b8fae10a": {
+      "symbol": "PT-USDe-25SEP2025",
+      "asset": "assets/earn_tokens/pteusde.png"
+    },
+    "1:0x62c6e813b9589c3631ba0cdb013acdb8544038b7": {
+      "symbol": "PT-USDe-27NOV2025",
+      "asset": "assets/earn_tokens/pteusde.png"
+    },
+    "1:0x917459337caac939d41d7493b3999f571d20d667": {
+      "symbol": "PT-USDe-31JUL2025",
+      "asset": "assets/earn_tokens/pteusde.png"
+    },
+    "1:0x1f84a51296691320478c98b8d77f2bbd17d34350": {
+      "symbol": "PT-USDe-5FEB2026",
+      "asset": "assets/earn_tokens/pteusde.png"
+    },
+    "1:0xaebf0bb9f57e89260d57f31af34eb58657d96ce0": {
+      "symbol": "PT-USDe-7MAY2026",
+      "asset": "assets/earn_tokens/pteusde.png"
+    },
+    "1:0x14bdc3a3ae09f5518b923b69489cbcafb238e617": {
+      "symbol": "PT-eUSDE-14AUG2025",
+      "asset": "assets/earn_tokens/pteusde.png"
+    },
+    "1:0x50d2c7992b802eef16c04feadab310f31866a545": {
+      "symbol": "PT-eUSDE-29MAY2025",
+      "asset": "assets/earn_tokens/pteusde.png"
+    },
+    "1:0x9f56094c450763769ba0ea9fe2876070c0fd5f77": {
+      "symbol": "PT-sUSDE-25SEP2025",
+      "asset": "assets/earn_tokens/ptsusde.png"
+    },
+    "1:0xe6a934089bbee34f832060ce98848359883749b3": {
+      "symbol": "PT-sUSDE-27NOV2025",
+      "asset": "assets/earn_tokens/ptsusde.png"
+    },
+    "1:0x3b3fb9c57858ef816833dc91565efcd85d96f634": {
+      "symbol": "PT-sUSDE-31JUL2025",
+      "asset": "assets/earn_tokens/ptsusde.png"
+    },
+    "1:0xe8483517077afa11a9b07f849cee2552f040d7b2": {
+      "symbol": "PT-sUSDE-5FEB2026",
+      "asset": "assets/earn_tokens/ptsusde.png"
+    },
+    "1:0x3de0ff76e8b528c092d47b9dac775931cef80f49": {
+      "symbol": "PT-sUSDE-7MAY2026",
+      "asset": "assets/earn_tokens/ptsusde.png"
+    },
+    "1:0x59bc9fae5d62b19d4f8d07d758047acb9ee19d34": {
+      "symbol": "PT-srUSDe-22OCT2026",
+      "asset": "assets/earn_tokens/ptsrusde.png"
+    },
+    "1:0x619d75e3b790ebc21c289f2805bb7177a7d732e2": {
+      "symbol": "PT-srUSDe-25JUN2026",
+      "asset": "assets/earn_tokens/ptsrusde.png"
+    },
+    "1:0x9bf45ab47747f4b4dd09b3c2c73953484b4eb375": {
+      "symbol": "PT-srUSDe-2APR2026",
+      "asset": "assets/earn_tokens/ptsrusde.png"
+    },
+    "1:0x6c3ea9036406852006290770bedfcaba0e23a0e8": {
+      "symbol": "PYUSD",
+      "asset": "assets/earn_tokens/pyusd.png"
+    },
+    "1:0x8292bb45bf1ee4d140127049757c2e0ff06317ed": {
+      "symbol": "RLUSD",
+      "asset": "assets/earn_tokens/rlusd.png"
+    },
+    "1:0xd33526068d116ce69f19a9ee46f0bd304f21a51f": {
+      "symbol": "RPL",
+      "asset": "assets/earn_tokens/rpl.png"
+    },
+    "1:0xc011a73ee8576fb46f5e1c5751ca3b9fe0af2a6f": {
+      "symbol": "SNX",
+      "asset": "assets/earn_tokens/snx.png"
+    },
+    "1:0xaf5191b0de278c7286d6c7cc6ab6bb8a73ba2cd6": {
+      "symbol": "STG",
+      "asset": "assets/earn_tokens/stg.png"
+    },
+    "1:0x1f9840a85d5af5bf1d1762f925bdaddc4201f984": {
+      "symbol": "UNI",
+      "asset": "assets/earn_tokens/uni.png"
+    },
+    "1:0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": {
+      "symbol": "USDC",
+      "asset": "assets/native_wallet/usdc_icon.png"
+    },
+    "1:0xe343167631d89b6ffc58b88d6b7fb0228795491d": {
+      "symbol": "USDG",
+      "asset": "assets/earn_tokens/usdg.png"
+    },
+    "1:0xdc035d45d973e3ec169d2276ddab16f1e407384f": {
+      "symbol": "USDS",
+      "asset": "assets/earn_tokens/usds.png"
+    },
+    "1:0xdac17f958d2ee523a2206206994597c13d831ec7": {
+      "symbol": "USDT",
+      "asset": "assets/earn_tokens/usdt.png"
+    },
+    "1:0x4c9edd5852cd905f086c759e8383e09bff1e68b3": {
+      "symbol": "USDe",
+      "asset": "assets/earn_tokens/usde.png"
+    },
+    "1:0xc139190f447e929f090edeb554d95abb8b18ac1c": {
+      "symbol": "USDtb",
+      "asset": "assets/earn_tokens/usdtb.png"
+    },
+    "1:0x2260fac5e5542a773aa44fbcfedf7c193bc2c599": {
+      "symbol": "WBTC",
+      "asset": "assets/earn_tokens/wbtc.png"
+    },
+    "1:0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": {
+      "symbol": "WETH",
+      "asset": "assets/earn_tokens/weth.png"
+    },
+    "1:0x68749665ff8d2d112fa859aa293f07a622782f38": {
+      "symbol": "XAUt",
+      "asset": "assets/earn_tokens/xaut.png"
+    },
+    "1:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": {
+      "symbol": "cbBTC",
+      "asset": "assets/earn_tokens/cbbtc.png"
+    },
+    "1:0xbe9895146f7af43049ca1c1ae358b0541ea49704": {
+      "symbol": "cbETH",
+      "asset": "assets/earn_tokens/cbeth.png"
+    },
+    "1:0xf939e0a03fb07f59a73314e73794be0e57ac1b4e": {
+      "symbol": "crvUSD",
+      "asset": "assets/earn_tokens/crvusd.png"
+    },
+    "1:0x657e8c867d8b37dcc18fa4caead9c45eb088c642": {
+      "symbol": "eBTC",
+      "asset": "assets/earn_tokens/ebtc.png"
+    },
+    "1:0x90d2af7d622ca3141efa4d8f1f24d86e5974cc8f": {
+      "symbol": "eUSDe",
+      "asset": "assets/earn_tokens/eusde.png"
+    },
+    "1:0xbf5495efe5db9ce00f80364c8b423567e58d2110": {
+      "symbol": "ezETH",
+      "asset": "assets/earn_tokens/ezeth.png"
+    },
+    "1:0xaca92e438df0b2401ff60da7e4337b687a2435da": {
+      "symbol": "mUSD",
+      "asset": "assets/earn_tokens/musd.png"
+    },
+    "1:0xf1c9acdc66974dfb6decb12aa385b9cd01190e38": {
+      "symbol": "osETH",
+      "asset": "assets/earn_tokens/oseth.png"
+    },
+    "1:0xae78736cd615f374d3085123a210448e74fc6393": {
+      "symbol": "rETH",
+      "asset": "assets/earn_tokens/reth.png"
+    },
+    "1:0xa1290d69c65a6fe4df752f95823fae25cb99e5a7": {
+      "symbol": "rsETH",
+      "asset": "assets/earn_tokens/rseth.png"
+    },
+    "1:0x83f20f44975d03b1b09e64809b757c47f942beea": {
+      "symbol": "sDAI",
+      "asset": "assets/earn_tokens/gnosissdai.png"
+    },
+    "1:0x9d39a5de30e57443bff2a8307a4256c8797a3497": {
+      "symbol": "sUSDe",
+      "asset": "assets/earn_tokens/susde.png"
+    },
+    "1:0x356b8d89c1e1239cbbb9de4815c39a1474d5ba7d": {
+      "symbol": "syrupUSDT",
+      "asset": "assets/earn_tokens/syrupusdt.png"
+    },
+    "1:0x18084fba666a33d37592fa2633fd49a74dd93a88": {
+      "symbol": "tBTC",
+      "asset": "assets/earn_tokens/tbtc.png"
+    },
+    "1:0xd11c452fc99cf405034ee446803b6f6c1f6d5ed8": {
+      "symbol": "tETH",
+      "asset": "assets/earn_tokens/teth.png"
+    },
+    "1:0xcd5fe23c85820f7b72d0926fc9b05b43e359b7ee": {
+      "symbol": "weETH",
+      "asset": "assets/earn_tokens/weeth.png"
+    },
+    "1:0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0": {
+      "symbol": "wstETH",
+      "asset": "assets/earn_tokens/wsteth.png"
+    },
+    "1:0x17418038ecf73ba4026c4f428547bf099706f27b": {
+      "symbol": "ACRED",
+      "asset": "assets/earn_tokens/aave-acred.png"
+    },
+    "1:0x5a0f93d040de44e78f251b03c43be9cf317dcf64": {
+      "symbol": "JAAA",
+      "asset": "assets/earn_tokens/aave-jaaa.png"
+    },
+    "1:0x8c213ee79581ff4984583c6a801e5263418c4b86": {
+      "symbol": "JTRSY",
+      "asset": "assets/earn_tokens/aave-jtrsy.png"
+    },
+    "1:0x14d60e7fdc0d71d8611742720e4c50e7a974020c": {
+      "symbol": "USCC",
+      "asset": "assets/earn_tokens/aave-uscc.png"
+    },
+    "1:0x43415eb6ff9db7e26a15b704e7a3edce97d31c4e": {
+      "symbol": "USTB",
+      "asset": "assets/earn_tokens/aave-ustb.png"
+    },
+    "1:0x136471a34f6ef19fe571effc1ca711fdb8e49f2b": {
+      "symbol": "USYC",
+      "asset": "assets/earn_tokens/aave-usyc.png"
+    },
+    "1:0x2255718832bc9fd3be1caf75084f4803da14ff01": {
+      "symbol": "VBILL",
+      "asset": "assets/earn_tokens/aave-vbill.png"
+    },
+    "1:0x7433806912eae67919e66aea853d46fa0aef98a8": {
+      "symbol": "mGLOBAL",
+      "asset": "assets/earn_tokens/aave-mglobal.png"
+    },
+    "42161:0xba5ddd1f9d7f570dc94a51479a000e3bce967196": {
+      "symbol": "AAVE",
+      "asset": "assets/earn_tokens/aave.png"
+    },
+    "42161:0x912ce59144191c1204e64559fe8253a0e49e6548": {
+      "symbol": "ARB",
+      "asset": "assets/earn_tokens/arb.png"
+    },
+    "42161:0xda10009cbd5d07dd0cecc66161fc93d7c9000da1": {
+      "symbol": "DAI",
+      "asset": "assets/earn_tokens/dai.png"
+    },
+    "42161:0xd22a58f79e9481d1a88e00c343885a588b34b68b": {
+      "symbol": "EURS",
+      "asset": "assets/earn_tokens/eurs.png"
+    },
+    "42161:0x17fc002b466eec40dae837fc4be5c67993ddbd6f": {
+      "symbol": "FRAX",
+      "asset": "assets/earn_tokens/frax.png"
+    },
+    "42161:0x7dff72693f6a4149b17e7c6314655f6a9f7c8b33": {
+      "symbol": "GHO",
+      "asset": "assets/earn_tokens/gho.png"
+    },
+    "42161:0xf97f4df75117a78c1a5a0dbb814af92458539fb4": {
+      "symbol": "LINK",
+      "asset": "assets/earn_tokens/link.png"
+    },
+    "42161:0x93b346b6bc2548da6a1e7d98e9a421b42541425b": {
+      "symbol": "LUSD",
+      "asset": "assets/earn_tokens/lusd.png"
+    },
+    "42161:0x3f56e0c36d275367b8c502090edf38289b3dea0d": {
+      "symbol": "MAI",
+      "asset": "assets/earn_tokens/mai.png"
+    },
+    "42161:0xff970a61a04b1ca14834a43f5de4533ebddb5cc8": {
+      "symbol": "USDC",
+      "asset": "assets/native_wallet/usdc_icon.png"
+    },
+    "42161:0xaf88d065e77c8cc2239327c5edb3a432268e5831": {
+      "symbol": "USDC",
+      "asset": "assets/native_wallet/usdc_icon.png"
+    },
+    "42161:0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9": {
+      "symbol": "USD₮0",
+      "asset": "assets/earn_tokens/usdt0.png"
+    },
+    "42161:0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f": {
+      "symbol": "WBTC",
+      "asset": "assets/earn_tokens/wbtc.png"
+    },
+    "42161:0x82af49447d8a07e3bd95bd0d56f35241523fbab1": {
+      "symbol": "WETH",
+      "asset": "assets/earn_tokens/weth.png"
+    },
+    "42161:0x2416092f143378750bb29b79ed961ab195cceea5": {
+      "symbol": "ezETH",
+      "asset": "assets/earn_tokens/ezeth.png"
+    },
+    "42161:0xec70dcb4a1efa46b8f2d97c310c9c4790ba5ffa8": {
+      "symbol": "rETH",
+      "asset": "assets/earn_tokens/reth.png"
+    },
+    "42161:0x4186bfc76e2e237523cbc30fd220fe055156b41f": {
+      "symbol": "rsETH",
+      "asset": "assets/earn_tokens/rseth.png"
+    },
+    "42161:0x6c84a8f1c29108f47a79964b5fe888d4f4d0de40": {
+      "symbol": "tBTC",
+      "asset": "assets/earn_tokens/tbtc.png"
+    },
+    "42161:0x35751007a407ca6feffe80b3cb397736d2cf4dbe": {
+      "symbol": "weETH",
+      "asset": "assets/earn_tokens/weeth.png"
+    },
+    "42161:0x5979d7b546e38e414f7e9822514be443a4800529": {
+      "symbol": "wstETH",
+      "asset": "assets/earn_tokens/wsteth.png"
+    },
+    "43114:0x63a72806098bd3d9520cc43356dd78afe5d386d9": {
+      "symbol": "AAVE.e",
+      "asset": "assets/earn_tokens/aave.png"
+    },
+    "43114:0x00000000efe302beaa2b3e6e1b18d08d69a9012a": {
+      "symbol": "AUSD",
+      "asset": "assets/earn_tokens/ausd.png"
+    },
+    "43114:0x152b9d0fdc40c096757f570a51e494bd4b943e50": {
+      "symbol": "BTC.b",
+      "asset": "assets/earn_tokens/btc.png"
+    },
+    "43114:0xd586e7f844cea2f87f50152665bcbc2c279d8d70": {
+      "symbol": "DAI.e",
+      "asset": "assets/earn_tokens/dai.png"
+    },
+    "43114:0xc891eb4cbdeff6e073e859e987815ed1505c2acd": {
+      "symbol": "EURC",
+      "asset": "assets/earn_tokens/eurc.png"
+    },
+    "43114:0xd24c2ad096400b6fbcd2ad8b24e7acbc21a1da64": {
+      "symbol": "FRAX",
+      "asset": "assets/earn_tokens/frax.png"
+    },
+    "43114:0xfc421ad3c883bf9e7c4f42de845c4e4405799e73": {
+      "symbol": "GHO",
+      "asset": "assets/earn_tokens/gho.png"
+    },
+    "43114:0x5947bb275c521040051d82396192181b413227a3": {
+      "symbol": "LINK.e",
+      "asset": "assets/earn_tokens/link.png"
+    },
+    "43114:0x5c49b268c9841aff1cc3b0a418ff5c3442ee3f3b": {
+      "symbol": "MAI",
+      "asset": "assets/earn_tokens/mai.png"
+    },
+    "43114:0xb97ef9ef8734c71904d8002f8b6bc66dd9c48a6e": {
+      "symbol": "USDC",
+      "asset": "assets/native_wallet/usdc_icon.png"
+    },
+    "43114:0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34": {
+      "symbol": "USDe",
+      "asset": "assets/earn_tokens/usde.png"
+    },
+    "43114:0x9702230a8ea53601f5cd2dc00fdbc13d4df4a8c7": {
+      "symbol": "USDt",
+      "asset": "assets/earn_tokens/usdt.png"
+    },
+    "43114:0xb31f66aa3c1e785363f0875a1b74e27b85fd66c7": {
+      "symbol": "WAVAX",
+      "asset": "assets/earn_tokens/wavax.png"
+    },
+    "43114:0x50b7545627a5162f82a992c33b87adc75187b218": {
+      "symbol": "WBTC.e",
+      "asset": "assets/earn_tokens/wbtc.png"
+    },
+    "43114:0x49d5c2bdffac6ce2bfdb6640f4f80f226bc10bab": {
+      "symbol": "WETH.e",
+      "asset": "assets/earn_tokens/weth.png"
+    },
+    "43114:0x2b2c81e08f1af8835a78bb2a90ae924ace0ea4be": {
+      "symbol": "sAVAX",
+      "asset": "assets/earn_tokens/savax.png"
+    },
+    "43114:0x211cc4dd073734da055fbf44a2b4667d5e5fe5d2": {
+      "symbol": "sUSDe",
+      "asset": "assets/earn_tokens/susde.png"
+    },
+    "43114:0x7bfd4ca2a6cf3a3fddd645d10b323031afe47ff0": {
+      "symbol": "wrsETH",
+      "asset": "assets/earn_tokens/wrseth.png"
+    },
+    "8453:0x63706e401c06ac8513145b7687a14804d17f814b": {
+      "symbol": "AAVE",
+      "asset": "assets/earn_tokens/aave.png"
+    },
+    "8453:0x60a3e35cc302bfa44cb288bc5a4f316fdb1adb42": {
+      "symbol": "EURC",
+      "asset": "assets/earn_tokens/eurc.png"
+    },
+    "8453:0x6bb7a212910682dcfdbd5bcbb3e28fb4e8da10ee": {
+      "symbol": "GHO",
+      "asset": "assets/earn_tokens/gho.png"
+    },
+    "8453:0xecac9c5f704e954931349da37f60e39f515c11c1": {
+      "symbol": "LBTC",
+      "asset": "assets/earn_tokens/lbtc.png"
+    },
+    "8453:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": {
+      "symbol": "USDC",
+      "asset": "assets/native_wallet/usdc_icon.png"
+    },
+    "8453:0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca": {
+      "symbol": "USDbC",
+      "asset": "assets/earn_tokens/usdbc.png"
+    },
+    "8453:0x4200000000000000000000000000000000000006": {
+      "symbol": "WETH",
+      "asset": "assets/earn_tokens/weth.png"
+    },
+    "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": {
+      "symbol": "cbBTC",
+      "asset": "assets/earn_tokens/cbbtc.png"
+    },
+    "8453:0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22": {
+      "symbol": "cbETH",
+      "asset": "assets/earn_tokens/cbeth.png"
+    },
+    "8453:0x2416092f143378750bb29b79ed961ab195cceea5": {
+      "symbol": "ezETH",
+      "asset": "assets/earn_tokens/ezeth.png"
+    },
+    "8453:0x660975730059246a68521a3e2fbd4740173100f5": {
+      "symbol": "syrupUSDC",
+      "asset": "assets/earn_tokens/syrupusdc.png"
+    },
+    "8453:0x236aa50979d5f3de3bd1eeb40e81137f22ab794b": {
+      "symbol": "tBTC",
+      "asset": "assets/earn_tokens/tbtc.png"
+    },
+    "8453:0x04c0599ae5a44757c0af6f9ec3b93da8976c150a": {
+      "symbol": "weETH",
+      "asset": "assets/earn_tokens/weeth.png"
+    },
+    "8453:0xedfa23602d0ec14714057867a78d01e94176bea0": {
+      "symbol": "wrsETH",
+      "asset": "assets/earn_tokens/wrseth.png"
+    },
+    "8453:0xc1cba3fcea344f92d9239c08c0568f6f2f0ee452": {
+      "symbol": "wstETH",
+      "asset": "assets/earn_tokens/wsteth.png"
+    },
+    "56:0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c": {
+      "symbol": "BTCB",
+      "asset": "assets/earn_tokens/btc.png"
+    },
+    "56:0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82": {
+      "symbol": "Cake",
+      "asset": "assets/earn_tokens/cake.png"
+    },
+    "56:0x2170ed0880ac9a755fd29b2688956bd959f933f8": {
+      "symbol": "ETH",
+      "asset": "assets/earn_tokens/eth.png"
+    },
+    "56:0xc5f0f7b66764f6ec8c8dff7ba683102295e16409": {
+      "symbol": "FDUSD",
+      "asset": "assets/earn_tokens/fdusd.png"
+    },
+    "56:0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d": {
+      "symbol": "USDC",
+      "asset": "assets/native_wallet/usdc_icon.png"
+    },
+    "56:0x55d398326f99059ff775485246999027b3197955": {
+      "symbol": "USDT",
+      "asset": "assets/earn_tokens/usdt.png"
+    },
+    "56:0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c": {
+      "symbol": "WBNB",
+      "asset": "assets/earn_tokens/aave-wbnb.png"
+    },
+    "56:0x26c5e01524d2e6280a48f2c50ff6de7e52e9611c": {
+      "symbol": "wstETH",
+      "asset": "assets/earn_tokens/wsteth.png"
+    },
+    "42220:0x471ece3750da237f93b8e339c536989b8978a438": {
+      "symbol": "CELO",
+      "asset": "assets/earn_tokens/aave-celo.png"
+    },
+    "42220:0xd8763cba276a3738e6de85b4b3bf5fded6d6ca73": {
+      "symbol": "EURm",
+      "asset": "assets/earn_tokens/eurm.png"
+    },
+    "42220:0xceba9300f2b948710d2653dd7b07f33a8b32118c": {
+      "symbol": "USDC",
+      "asset": "assets/native_wallet/usdc_icon.png"
+    },
+    "42220:0x765de816845861e75a25fca122bb6898b8b1282a": {
+      "symbol": "USDm",
+      "asset": "assets/earn_tokens/usdm.png"
+    },
+    "42220:0x48065fbbe25f71c9282ddf5e1cd6d6a887483d5e": {
+      "symbol": "USD₮",
+      "asset": "assets/earn_tokens/usdt.png"
+    },
+    "42220:0xd221812de1bd094f35587ee8e174b07b6167d9af": {
+      "symbol": "WETH",
+      "asset": "assets/earn_tokens/weth.png"
+    },
+    "100:0xcb444e90d8198415266c6a2724b7900fb12fc56e": {
+      "symbol": "EURe",
+      "asset": "assets/earn_tokens/eure.png"
+    },
+    "100:0xfc421ad3c883bf9e7c4f42de845c4e4405799e73": {
+      "symbol": "GHO",
+      "asset": "assets/earn_tokens/gho.png"
+    },
+    "100:0x9c58bacc331c9aa871afd802db6379a98e80cedb": {
+      "symbol": "GNO",
+      "asset": "assets/earn_tokens/gno.png"
+    },
+    "100:0xddafbb505ad214d7b80b1f830fccc89b60fb7a83": {
+      "symbol": "USDC",
+      "asset": "assets/native_wallet/usdc_icon.png"
+    },
+    "100:0x2a22f9c3b484c3629090feed35f17ff8f88f76f0": {
+      "symbol": "USDC.e",
+      "asset": "assets/native_wallet/usdc_icon.png"
+    },
+    "100:0x6a023ccd1ff6f2045c3309768ead9e68f978f6e1": {
+      "symbol": "WETH",
+      "asset": "assets/earn_tokens/weth.png"
+    },
+    "100:0xe91d153e0b41518a2ce8dd3d7944fa863463a97d": {
+      "symbol": "WXDAI",
+      "asset": "assets/earn_tokens/wxdai.png"
+    },
+    "100:0xaf204776c7245bf4147c2612bf6e5972ee483701": {
+      "symbol": "sDAI",
+      "asset": "assets/earn_tokens/gnosissdai.png"
+    },
+    "100:0x6c76971f98945ae98dd7d4dfca8711ebea946ea6": {
+      "symbol": "wstETH",
+      "asset": "assets/earn_tokens/wsteth.png"
+    },
+    "59144:0x176211869ca2b568f2a7d4ee941e073a821ee1ff": {
+      "symbol": "USDC",
+      "asset": "assets/native_wallet/usdc_icon.png"
+    },
+    "59144:0xa219439258ca9da29e9cc4ce5596924745e12b93": {
+      "symbol": "USDT",
+      "asset": "assets/earn_tokens/usdt.png"
+    },
+    "59144:0x3aab2285ddcddad8edf438c1bab47e1a9d05a9b4": {
+      "symbol": "WBTC",
+      "asset": "assets/earn_tokens/wbtc.png"
+    },
+    "59144:0xe5d7c2a44ffddf6b295a15c148167daaaf5cf34f": {
+      "symbol": "WETH",
+      "asset": "assets/earn_tokens/weth.png"
+    },
+    "59144:0x2416092f143378750bb29b79ed961ab195cceea5": {
+      "symbol": "ezETH",
+      "asset": "assets/earn_tokens/ezeth.png"
+    },
+    "59144:0xaca92e438df0b2401ff60da7e4337b687a2435da": {
+      "symbol": "mUSD",
+      "asset": "assets/earn_tokens/musd.png"
+    },
+    "59144:0x1bf74c010e6320bab11e2e5a532b5ac15e0b8aa6": {
+      "symbol": "weETH",
+      "asset": "assets/earn_tokens/weeth.png"
+    },
+    "59144:0xd2671165570f41bbb3b0097893300b6eb6101e6c": {
+      "symbol": "wrsETH",
+      "asset": "assets/earn_tokens/wrseth.png"
+    },
+    "59144:0xb5bedd42000b71fdde22d3ee8a79bd49a568fc8f": {
+      "symbol": "wstETH",
+      "asset": "assets/earn_tokens/wsteth.png"
+    },
+    "1088:0xdeaddeaddeaddeaddeaddeaddeaddeaddead0000": {
+      "symbol": "Metis",
+      "asset": "assets/earn_tokens/metis.png"
+    },
+    "1088:0x420000000000000000000000000000000000000a": {
+      "symbol": "WETH",
+      "asset": "assets/earn_tokens/weth.png"
+    },
+    "1088:0x4c078361fc9bbb78df910800a991c7c3dd2f6ce0": {
+      "symbol": "m.DAI",
+      "asset": "assets/earn_tokens/dai.png"
+    },
+    "1088:0xea32a96608495e54156ae48931a7c20f0dcc1a21": {
+      "symbol": "m.USDC",
+      "asset": "assets/native_wallet/usdc_icon.png"
+    },
+    "1088:0xbb06dca3ae6887fabf931640f67cab3e3a16f4dc": {
+      "symbol": "m.USDT",
+      "asset": "assets/earn_tokens/usdt.png"
+    },
+    "10:0x76fb31fb4af56892a25e32cfc43de717950c9278": {
+      "symbol": "AAVE",
+      "asset": "assets/earn_tokens/aave.png"
+    },
+    "10:0xda10009cbd5d07dd0cecc66161fc93d7c9000da1": {
+      "symbol": "DAI",
+      "asset": "assets/earn_tokens/dai.png"
+    },
+    "10:0x350a791bfc2c21f9ed5d10980dad2e2638ffa7f6": {
+      "symbol": "LINK",
+      "asset": "assets/earn_tokens/link.png"
+    },
+    "10:0xc40f949f8a4e094d1b49a23ea9241d289b7b2819": {
+      "symbol": "LUSD",
+      "asset": "assets/earn_tokens/lusd.png"
+    },
+    "10:0xdfa46478f9e5ea86d57387849598dbfb2e964b02": {
+      "symbol": "MAI",
+      "asset": "assets/earn_tokens/mai.png"
+    },
+    "10:0x4200000000000000000000000000000000000042": {
+      "symbol": "OP",
+      "asset": "assets/earn_tokens/op.png"
+    },
+    "10:0x7f5c764cbc14f9669b88837ca1490cca17c31607": {
+      "symbol": "USDC",
+      "asset": "assets/native_wallet/usdc_icon.png"
+    },
+    "10:0x0b2c639c533813f4aa9d7837caf62653d097ff85": {
+      "symbol": "USDC",
+      "asset": "assets/native_wallet/usdc_icon.png"
+    },
+    "10:0x94b008aa00579c1307b0ef2c499ad98a8ce58e58": {
+      "symbol": "USDT",
+      "asset": "assets/earn_tokens/usdt.png"
+    },
+    "10:0x68f180fcce6836688e9084f035309e29bf0a2095": {
+      "symbol": "WBTC",
+      "asset": "assets/earn_tokens/wbtc.png"
+    },
+    "10:0x4200000000000000000000000000000000000006": {
+      "symbol": "WETH",
+      "asset": "assets/earn_tokens/weth.png"
+    },
+    "10:0x9bcef72be871e61ed4fbbc7630889bee758eb81d": {
+      "symbol": "rETH",
+      "asset": "assets/earn_tokens/reth.png"
+    },
+    "10:0x8c6f28f2f1a3c87f0f938b96d27520d9751ec8d9": {
+      "symbol": "sUSD",
+      "asset": "assets/earn_tokens/susd.png"
+    },
+    "10:0x1f32b1c2345538c0c6f582fcb022739c4a194ebb": {
+      "symbol": "wstETH",
+      "asset": "assets/earn_tokens/wsteth.png"
+    },
+    "137:0xd6df932a45c0f255f85145f286ea0b292b21c90b": {
+      "symbol": "AAVE",
+      "asset": "assets/earn_tokens/aave.png"
+    },
+    "137:0x9a71012b13ca4d3d0cdc72a177df3ef03b0e76a3": {
+      "symbol": "BAL",
+      "asset": "assets/earn_tokens/bal.png"
+    },
+    "137:0x172370d5cd63279efa6d502dab29171933a610af": {
+      "symbol": "CRV",
+      "asset": "assets/earn_tokens/crv.png"
+    },
+    "137:0x8f3cf7ad23cd3cadbd9735aff958023239c6a063": {
+      "symbol": "DAI",
+      "asset": "assets/earn_tokens/dai.png"
+    },
+    "137:0x85955046df4668e1dd369d2de9f3aeb98dd2a369": {
+      "symbol": "DPI",
+      "asset": "assets/earn_tokens/dpi.png"
+    },
+    "137:0xe0b52e49357fd4daf2c15e02058dce6bc0057db4": {
+      "symbol": "EURA",
+      "asset": "assets/earn_tokens/eura.png"
+    },
+    "137:0xe111178a87a3bff0c8d18decba5798827539ae99": {
+      "symbol": "EURS",
+      "asset": "assets/earn_tokens/eurs.png"
+    },
+    "137:0x385eeac5cb85a38a9a07a70c73e0a3271cfb54a7": {
+      "symbol": "GHST",
+      "asset": "assets/earn_tokens/ghst.png"
+    },
+    "137:0x53e0bca35ec356bd5dddfebbd1fc0fd03fabad39": {
+      "symbol": "LINK",
+      "asset": "assets/earn_tokens/link.png"
+    },
+    "137:0xfa68fb4628dff1028cfec22b4162fccd0d45efb6": {
+      "symbol": "MaticX",
+      "asset": "assets/earn_tokens/maticx.png"
+    },
+    "137:0x0b3f868e0be5597d5db7feb59e1cadbb0fdda50a": {
+      "symbol": "SUSHI",
+      "asset": "assets/earn_tokens/sushi.png"
+    },
+    "137:0x2791bca1f2de4661ed88a30c99a7a9449aa84174": {
+      "symbol": "USDC",
+      "asset": "assets/native_wallet/usdc_icon.png"
+    },
+    "137:0x3c499c542cef5e3811e1192ce70d8cc03d5c3359": {
+      "symbol": "USDC",
+      "asset": "assets/native_wallet/usdc_icon.png"
+    },
+    "137:0xc2132d05d31c914a87c6611c10748aeb04b58e8f": {
+      "symbol": "USDT0",
+      "asset": "assets/earn_tokens/usdt0.png"
+    },
+    "137:0x1bfd67037b42cf73acf2047067bd4f2c47d9bfd6": {
+      "symbol": "WBTC",
+      "asset": "assets/earn_tokens/wbtc.png"
+    },
+    "137:0x7ceb23fd6bc0add59e62ac25578270cff1b9f619": {
+      "symbol": "WETH",
+      "asset": "assets/earn_tokens/weth.png"
+    },
+    "137:0x0d500b1d8e8ef31e21c99d1db9a6444d3adf1270": {
+      "symbol": "WPOL",
+      "asset": "assets/earn_tokens/wmatic.png"
+    },
+    "137:0x4e3decbb3645551b8a19f0ea1678079fcb33fb4c": {
+      "symbol": "jEUR",
+      "asset": "assets/earn_tokens/jeur.png"
+    },
+    "137:0xa3fa99a148fa48d14ed51d610c367c61876997f1": {
+      "symbol": "miMATIC",
+      "asset": "assets/earn_tokens/mai.png"
+    },
+    "137:0x3a58a54c066fdc0f2d55fc9c89f0415c92ebf3c4": {
+      "symbol": "stMATIC",
+      "asset": "assets/earn_tokens/stmatic.png"
+    },
+    "137:0x03b54a6e9a984069379fae1a4fc4dbae93b3bccd": {
+      "symbol": "wstETH",
+      "asset": "assets/earn_tokens/wsteth.png"
+    },
+    "534352:0xd29687c813d741e2f938f4ac377128810e217b1b": {
+      "symbol": "SCR",
+      "asset": "assets/earn_tokens/scr.png"
+    },
+    "534352:0x06efdbff2a14a7c8e15944d1f4a48f9f95f663a4": {
+      "symbol": "USDC",
+      "asset": "assets/native_wallet/usdc_icon.png"
+    },
+    "534352:0x5300000000000000000000000000000000000004": {
+      "symbol": "WETH",
+      "asset": "assets/earn_tokens/weth.png"
+    },
+    "534352:0x01f0a31698c4d065659b9bdc21b3610292a1c506": {
+      "symbol": "weETH",
+      "asset": "assets/earn_tokens/weeth.png"
+    },
+    "534352:0xf610a9dfb7c89644979b4a0f27063e9e7d7cda32": {
+      "symbol": "wstETH",
+      "asset": "assets/earn_tokens/wsteth.png"
+    },
+    "1868:0xba9986d2381edf1da03b0b9c1f8b00dc4aacc369": {
+      "symbol": "USDC.e",
+      "asset": "assets/native_wallet/usdc_icon.png"
+    },
+    "1868:0x3a337a6ada9d885b6ad95ec48f9b75f197b5ae35": {
+      "symbol": "USDT",
+      "asset": "assets/earn_tokens/usdt.png"
+    },
+    "1868:0x4200000000000000000000000000000000000006": {
+      "symbol": "WETH",
+      "asset": "assets/earn_tokens/weth.png"
+    },
+    "146:0x29219dd400f2bf60e5a23d13be72b486d4038894": {
+      "symbol": "USDC",
+      "asset": "assets/native_wallet/usdc_icon.png"
+    },
+    "146:0x50c42deacd8fc9773493ed674b675be577f2634b": {
+      "symbol": "WETH",
+      "asset": "assets/earn_tokens/weth.png"
+    },
+    "146:0xe5da20f15420ad15de0fa650600afc998bbe3955": {
+      "symbol": "stS",
+      "asset": "assets/earn_tokens/sts.png"
+    },
+    "146:0x039e2fb66102314ce7b64ce5ce3e5183bc94ad38": {
+      "symbol": "wS",
+      "asset": "assets/earn_tokens/ws.png"
+    },
+    "324:0x1d17cbcf0d6d143135ae902365d2e5e2a16538d4": {
+      "symbol": "USDC",
+      "asset": "assets/native_wallet/usdc_icon.png"
+    },
+    "324:0x493257fd37edb34451f62edf8d2a0c418852ba4c": {
+      "symbol": "USDT",
+      "asset": "assets/earn_tokens/usdt.png"
+    },
+    "324:0x5aea5775959fbc2557cc8789bc1bf90a239d9a91": {
+      "symbol": "WETH",
+      "asset": "assets/earn_tokens/weth.png"
+    },
+    "324:0x5a7d6b2f92c77fad6ccabd7ee0624e64907eaf3e": {
+      "symbol": "ZK",
+      "asset": "assets/earn_tokens/zk.png"
+    },
+    "324:0xad17da2f6ac76746ef261e835c50b2651ce36da8": {
+      "symbol": "sUSDe",
+      "asset": "assets/earn_tokens/susde.png"
+    },
+    "324:0xc1fa6e2e8667d9be0ca938a54c7e0285e9df924a": {
+      "symbol": "weETH",
+      "asset": "assets/earn_tokens/weeth.png"
+    },
+    "324:0xd4169e045bcf9a86cc00101225d9ed61d2f51af2": {
+      "symbol": "wrsETH",
+      "asset": "assets/earn_tokens/wrseth.png"
+    },
+    "324:0x703b52f2b28febcb60e1372858af5b18849fe867": {
+      "symbol": "wstETH",
+      "asset": "assets/earn_tokens/wsteth.png"
+    },
+    "9745:0xb77e872a68c62cfc0dfb02c067ecc3da23b4bbf3": {
+      "symbol": "GHO",
+      "asset": "assets/earn_tokens/gho.png"
+    },
+    "9745:0x93b544c330f60a2aa05ced87aeeffb8d38fd8c9a": {
+      "symbol": "PT-USDe-15JAN2026",
+      "asset": "assets/earn_tokens/pteusde.png"
+    },
+    "9745:0x23b17d3944742ace3d0c71586fcb320d1e4a1ed2": {
+      "symbol": "PT-USDe-18JUN2026",
+      "asset": "assets/earn_tokens/aave-ptusde.png"
+    },
+    "9745:0x54dc267be2839303ff1e323584a16e86cec4aa44": {
+      "symbol": "PT-USDe-9APR2026",
+      "asset": "assets/earn_tokens/pteusde.png"
+    },
+    "9745:0x02fcc4989b4c9d435b7ced3fe1ba4cf77bbb5dd8": {
+      "symbol": "PT-sUSDE-15JAN2026",
+      "asset": "assets/earn_tokens/ptsusde.png"
+    },
+    "9745:0x30559e3d35e33ab69399a3fe9f383d32bd3c016e": {
+      "symbol": "PT-sUSDE-18JUN2026",
+      "asset": "assets/earn_tokens/ptsusde.png"
+    },
+    "9745:0xf7fb83435f455bd970f2d9f943f4eece1941b3e9": {
+      "symbol": "PT-sUSDE-22OCT2026",
+      "asset": "assets/earn_tokens/ptsusde.png"
+    },
+    "9745:0xab509448ad489e2e1341e25cc500f2596464cc82": {
+      "symbol": "PT-sUSDE-9APR2026",
+      "asset": "assets/earn_tokens/ptsusde.png"
+    },
+    "9745:0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb": {
+      "symbol": "USDT0",
+      "asset": "assets/earn_tokens/usdt0.png"
+    },
+    "9745:0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34": {
+      "symbol": "USDe",
+      "asset": "assets/earn_tokens/usde.png"
+    },
+    "9745:0x9895d81bb462a195b4922ed7de0e3acd007c32cb": {
+      "symbol": "WETH",
+      "asset": "assets/earn_tokens/weth.png"
+    },
+    "9745:0x6100e367285b01f48d07953803a2d8dca5d19873": {
+      "symbol": "WXPL",
+      "asset": "assets/earn_tokens/xpl.png"
+    },
+    "9745:0x1b64b9025eebb9a6239575df9ea4b9ac46d4d193": {
+      "symbol": "XAUt0",
+      "asset": "assets/earn_tokens/xaut0.png"
+    },
+    "9745:0x211cc4dd073734da055fbf44a2b4667d5e5fe5d2": {
+      "symbol": "sUSDe",
+      "asset": "assets/earn_tokens/susde.png"
+    },
+    "9745:0xc4374775489cb9c56003bf2c9b12495fc64f0771": {
+      "symbol": "syrupUSDT",
+      "asset": "assets/earn_tokens/syrupusdt.png"
+    },
+    "9745:0xa3d68b74bf0528fdd07263c60d6488749044914b": {
+      "symbol": "weETH",
+      "asset": "assets/earn_tokens/weeth.png"
+    },
+    "9745:0xe561fe05c39075312aa9bc6af79ddae981461359": {
+      "symbol": "wrsETH",
+      "asset": "assets/earn_tokens/wrseth.png"
+    },
+    "9745:0xe48d935e6c9e735463cccf29a7f11e32bc09136e": {
+      "symbol": "wstETH",
+      "asset": "assets/earn_tokens/wsteth.png"
+    },
+    "57073:0xfc421ad3c883bf9e7c4f42de845c4e4405799e73": {
+      "symbol": "GHO",
+      "asset": "assets/earn_tokens/gho.png"
+    },
+    "57073:0xae4efbc7736f963982aacb17efa37fcbab924cb3": {
+      "symbol": "SolvBTC",
+      "asset": "assets/earn_tokens/solvbtc.png"
+    },
+    "57073:0x2d270e6886d130d724215a266106e6832161eaed": {
+      "symbol": "USDC",
+      "asset": "assets/native_wallet/usdc_icon.png"
+    },
+    "57073:0xe343167631d89b6ffc58b88d6b7fb0228795491d": {
+      "symbol": "USDG",
+      "asset": "assets/earn_tokens/usdg.png"
+    },
+    "57073:0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34": {
+      "symbol": "USDe",
+      "asset": "assets/earn_tokens/usde.png"
+    },
+    "57073:0x0200c29006150606b650577bbe7b6248f58470c1": {
+      "symbol": "USD₮0",
+      "asset": "assets/earn_tokens/usdt0.png"
+    },
+    "57073:0x4200000000000000000000000000000000000006": {
+      "symbol": "WETH",
+      "asset": "assets/earn_tokens/weth.png"
+    },
+    "57073:0x2416092f143378750bb29b79ed961ab195cceea5": {
+      "symbol": "ezETH",
+      "asset": "assets/earn_tokens/ezeth.png"
+    },
+    "57073:0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98": {
+      "symbol": "kBTC",
+      "asset": "assets/earn_tokens/kbtc.png"
+    },
+    "57073:0x211cc4dd073734da055fbf44a2b4667d5e5fe5d2": {
+      "symbol": "sUSDe",
+      "asset": "assets/earn_tokens/susde.png"
+    },
+    "57073:0x8a76fe7fa6da27f85a626c5c53730b38d13603d7": {
+      "symbol": "syrupUSDT",
+      "asset": "assets/earn_tokens/syrupusdt.png"
+    },
+    "57073:0xa3d68b74bf0528fdd07263c60d6488749044914b": {
+      "symbol": "weETH",
+      "asset": "assets/earn_tokens/weeth.png"
+    },
+    "57073:0x9f0a74a92287e323eb95c1cd9ecdbeb0e397cae4": {
+      "symbol": "wrsETH",
+      "asset": "assets/earn_tokens/wrseth.png"
+    },
+    "5000:0xc96de26018a54d51c097160568752c4e3bd6c364": {
+      "symbol": "FBTC",
+      "asset": "assets/earn_tokens/fbtc.png"
+    },
+    "5000:0xfc421ad3c883bf9e7c4f42de845c4e4405799e73": {
+      "symbol": "GHO",
+      "asset": "assets/earn_tokens/gho.png"
+    },
+    "5000:0x09bc4e0d864854c6afb6eb9a9cdf58ac190d0df9": {
+      "symbol": "USDC",
+      "asset": "assets/native_wallet/usdc_icon.png"
+    },
+    "5000:0x779ded0c9e1022225f8e0630b35a9b54be713736": {
+      "symbol": "USDT0",
+      "asset": "assets/earn_tokens/usdt0.png"
+    },
+    "5000:0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34": {
+      "symbol": "USDe",
+      "asset": "assets/earn_tokens/usde.png"
+    },
+    "5000:0xdeaddeaddeaddeaddeaddeaddeaddeaddead1111": {
+      "symbol": "WETH",
+      "asset": "assets/earn_tokens/weth.png"
+    },
+    "5000:0x78c1b0c915c4faa5fffa6cabf0219da63d7f4cb8": {
+      "symbol": "WMNT",
+      "asset": "assets/earn_tokens/wmnt.png"
+    },
+    "5000:0x211cc4dd073734da055fbf44a2b4667d5e5fe5d2": {
+      "symbol": "sUSDe",
+      "asset": "assets/earn_tokens/susde.png"
+    },
+    "5000:0x051665f2455116e929b9972c36d23070f5054ce0": {
+      "symbol": "syrupUSDT",
+      "asset": "assets/earn_tokens/syrupusdt.png"
+    },
+    "5000:0x93e855643e940d025be2e529272e4dbd15a2cf74": {
+      "symbol": "wrsETH",
+      "asset": "assets/earn_tokens/wrseth.png"
+    },
+    "4326:0xb0f70c0bd6fd87dbeb7c10dc692a2a6106817072": {
+      "symbol": "BTC.b",
+      "asset": "assets/earn_tokens/btc.png"
+    },
+    "4326:0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb": {
+      "symbol": "USDT0",
+      "asset": "assets/earn_tokens/usdt0.png"
+    },
+    "4326:0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34": {
+      "symbol": "USDe",
+      "asset": "assets/earn_tokens/usde.png"
+    },
+    "4326:0xfafddbb3fc7688494971a79cc65dca3ef82079e7": {
+      "symbol": "USDm",
+      "asset": "assets/earn_tokens/usdm.png"
+    },
+    "4326:0x4200000000000000000000000000000000000006": {
+      "symbol": "WETH",
+      "asset": "assets/earn_tokens/weth.png"
+    },
+    "4326:0x09601a65e7de7bc8a19813d263dd9e98bfdc3c57": {
+      "symbol": "ezETH",
+      "asset": "assets/earn_tokens/ezeth.png"
+    },
+    "4326:0x88887be419578051ff9f4eb6c858a951921d8888": {
+      "symbol": "stcUSD",
+      "asset": "assets/earn_tokens/aave-stcusd.png"
+    },
+    "4326:0x4fc44be15e9b6e30c1e774e2c87a21d3e8b5403f": {
+      "symbol": "wrsETH",
+      "asset": "assets/earn_tokens/wrseth.png"
+    },
+    "4326:0x601ac63637933d88285a025c685ac4e9a92a98da": {
+      "symbol": "wstETH",
+      "asset": "assets/earn_tokens/wsteth.png"
+    },
+    "196:0xde6539018b095353a40753dc54c91c68c9487d4e": {
+      "symbol": "GHO",
+      "asset": "assets/earn_tokens/gho.png"
+    },
+    "196:0x5ea1f184af5ced57725213d8267b5c4c834557d4": {
+      "symbol": "PT-USDG-25FEB2027",
+      "asset": "assets/earn_tokens/aave-ptusdg.png"
+    },
+    "196:0x9a09a9e491db3dd8ada5b1b889991ac9ad5fd362": {
+      "symbol": "PT-USDG-29OCT2026",
+      "asset": "assets/earn_tokens/aave-ptusdg.png"
+    },
+    "196:0xb6ceceab302e2e4948951ee7843fc24e92933061": {
+      "symbol": "USDC",
+      "asset": "assets/native_wallet/usdc_icon.png"
+    },
+    "196:0x4ae46a509f6b1d9056937ba4500cb143933d2dc8": {
+      "symbol": "USDG",
+      "asset": "assets/earn_tokens/usdg.png"
+    },
+    "196:0x779ded0c9e1022225f8e0630b35a9b54be713736": {
+      "symbol": "USD₮0",
+      "asset": "assets/earn_tokens/usdt0.png"
+    },
+    "196:0xe538905cf8410324e03a5a23c1c177a474d59b2b": {
+      "symbol": "WOKB",
+      "asset": "assets/earn_tokens/wokb.png"
+    },
+    "196:0xafeab3b85b6a56cf5f02317f0f7a23340eb983d7": {
+      "symbol": "xBETH",
+      "asset": "assets/earn_tokens/xbeth.png"
+    },
+    "196:0xb7c00000bcdeef966b20b3d884b98e64d2b06b4f": {
+      "symbol": "xBTC",
+      "asset": "assets/earn_tokens/xbtc.png"
+    },
+    "196:0xe7b000003a45145decf8a28fc755ad5ec5ea025a": {
+      "symbol": "xETH",
+      "asset": "assets/earn_tokens/xeth.png"
+    },
+    "196:0x14a686103854dab7b8801e31979caa595835b25d": {
+      "symbol": "xOKSOL",
+      "asset": "assets/earn_tokens/xoksol.png"
+    },
+    "196:0x505000008de8748dbd4422ff4687a4fc9beba15b": {
+      "symbol": "xSOL",
+      "asset": "assets/earn_tokens/xsol.png"
+    },
+    "143:0x00000000efe302beaa2b3e6e1b18d08d69a9012a": {
+      "symbol": "AUSD",
+      "asset": "assets/earn_tokens/ausd.png"
+    },
+    "143:0xfc421ad3c883bf9e7c4f42de845c4e4405799e73": {
+      "symbol": "GHO",
+      "asset": "assets/earn_tokens/gho.png"
+    },
+    "143:0x754704bc059f8c67012fed69bc8a327a5aafb603": {
+      "symbol": "USDC",
+      "asset": "assets/native_wallet/usdc_icon.png"
+    },
+    "143:0xe7cd86e13ac4309349f30b3435a9d337750fc82d": {
+      "symbol": "USDT0",
+      "asset": "assets/earn_tokens/usdt0.png"
+    },
+    "143:0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34": {
+      "symbol": "USDe",
+      "asset": "assets/earn_tokens/usde.png"
+    },
+    "143:0xee8c0e9f1bffb4eb878d8f15f368a02a35481242": {
+      "symbol": "WETH",
+      "asset": "assets/earn_tokens/weth.png"
+    },
+    "143:0xd18b7ec58cdf4876f6afebd3ed1730e4ce10414b": {
+      "symbol": "cbBTC",
+      "asset": "assets/earn_tokens/cbbtc.png"
+    },
+    "143:0xaca92e438df0b2401ff60da7e4337b687a2435da": {
+      "symbol": "mUSD",
+      "asset": "assets/earn_tokens/musd.png"
+    },
+    "143:0x211cc4dd073734da055fbf44a2b4667d5e5fe5d2": {
+      "symbol": "sUSDe",
+      "asset": "assets/earn_tokens/susde.png"
+    },
+    "143:0xab6e5a0c3799d020c790d34f7b2c02639e238af7": {
+      "symbol": "syrupUSDC",
+      "asset": "assets/earn_tokens/syrupusdc.png"
+    },
+    "143:0xa3d68b74bf0528fdd07263c60d6488749044914b": {
+      "symbol": "weETH",
+      "asset": "assets/earn_tokens/weeth.png"
+    },
+    "143:0x10aeaf63194db8d453d4d85a06e5efe1dd0b5417": {
+      "symbol": "wstETH",
+      "asset": "assets/earn_tokens/wsteth.png"
+    }
+  },
+  "missing": {
+    "57073:0xad09cd20e513e4d8cb78036f77ab9afde8555929": "kHYPE",
+    "143:0x8b562578b2f9aa8c14ccda3c5d6cbcead3b06a57": "PT-AUSD-17DEC2026",
+    "143:0x9fc74f8ed616b5baf52a170caa97d6d3898602d1": "PT-AUSD-8OCT2026"
+  },
+  "visibleTokens": 93,
+  "visibleMissing": []
+}

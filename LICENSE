@@ -1,0 +1,48 @@
+Qwold Wallet App Source Review License
+Version 1.1
+
+Copyright (c) Huaxin. All rights reserved.
+
+1. Permitted use
+
+Huaxin grants you a limited, non-exclusive, non-transferable license to
+inspect the source and to copy, modify, build, and run it locally solely for
+personal learning, security auditing, and non-commercial testing. You may
+report security findings and share excerpts reasonably necessary to explain
+them. Keep copyright and license notices intact.
+
+2. Restrictions
+
+Without explicit written permission from Huaxin, commercial use is strictly
+prohibited. Prohibited uses include running the software or a derivative in
+production for commercial competition or advantage, issuing or distributing
+a competing wallet, and operating a competing wallet service.
+
+You may not redistribute the source code or binaries, publish modified
+versions, sublicense the software, or deploy it to serve end users without
+explicit written permission from Huaxin, subject to the allowance for
+security findings in Section 1.
+
+3. Ownership and third-party materials
+
+The source code is owned by Huaxin or its respective licensors. Components
+identified as third-party materials are governed by their own license terms.
+This license does not replace or expand those terms.
+
+4. No warranty
+
+THE SOURCE CODE IS PROVIDED "AS IS", WITHOUT WARRANTIES OR CONDITIONS OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE, AND NON-INFRINGEMENT. TO THE MAXIMUM EXTENT PERMITTED BY LAW, HUAXIN
+WILL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM,
+OUT OF, OR IN CONNECTION WITH THE SOURCE CODE OR ITS USE.
+
+5. Termination
+
+This license terminates automatically if you violate its terms. Upon
+termination, you must stop using the source code and destroy copies in your
+possession, except where retention is required by law.
+
+6. Contact
+
+For permission requests, contact Huaxin through https://hxqsec.com.

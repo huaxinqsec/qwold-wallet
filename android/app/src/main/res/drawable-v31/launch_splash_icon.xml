@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12 masks system splash icons. Keep the shared artwork inside its safe area. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:width="288dp" android:height="288dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@android:color/transparent" />
+        </shape>
+    </item>
+    <item android:width="192dp" android:height="140.8dp" android:gravity="center"
+        android:drawable="@drawable/launch_branding" />
+</layer-list>
