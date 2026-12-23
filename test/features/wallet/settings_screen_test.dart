@@ -236,7 +236,7 @@ void main() {
   }
 
   test('uses the native terms of service address', () {
-    expect(termsOfServiceUrl, 'https://qwold.com/terms.html');
+    expect(termsOfServiceUrl, 'https://example.invalid/terms.html');
   });
 }
 

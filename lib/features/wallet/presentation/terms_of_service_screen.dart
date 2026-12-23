@@ -12,12 +12,12 @@ import 'terms_reader_style.dart';
 
 const termsOfServiceUrl = String.fromEnvironment(
   'TERMS_OF_SERVICE_URL',
-  defaultValue: 'https://qwold.com/terms.html',
+  defaultValue: 'https://example.invalid/terms.html',
 );
 
 const privacyPolicyUrl = String.fromEnvironment(
   'PRIVACY_POLICY_URL',
-  defaultValue: 'https://qwold.com/privacy.html',
+  defaultValue: 'https://example.invalid/privacy.html',
 );
 
 class _ReaderColors {

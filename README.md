@@ -70,4 +70,4 @@ See [LICENSE](LICENSE) for the complete terms. Third-party dependencies, bundled
 
 ## Organization
 
-Huaxin — [hxqsec.com](https://hxqsec.com)
+Huaxin
